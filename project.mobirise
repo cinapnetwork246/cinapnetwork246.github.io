@@ -1,0 +1,2983 @@
+{
+  "settings": {
+    "name": "CINAP",
+    "currentPage": "about.html",
+    "theme": {
+      "name": "originm5",
+      "title": "OriginM5",
+      "titlePreset": "OriginM5",
+      "styling": {
+        "primaryColor": "#0c0c0c",
+        "secondaryColor": "#1074bc",
+        "successColor": "#00b6bc",
+        "infoColor": "#972f4f",
+        "warningColor": "#e6c593",
+        "dangerColor": "#63453a",
+        "mainFont": "Host Grotesk",
+        "display1Font": "Host Grotesk",
+        "display1Size": 11.8,
+        "display2Font": "Host Grotesk",
+        "display2Size": 4.15,
+        "display5Font": "Host Grotesk",
+        "display5Size": 1.5,
+        "display7Font": "Host Grotesk",
+        "display7Size": 1.15,
+        "display4Font": "Host Grotesk",
+        "display4Size": 0.95,
+        "isRoundedImages": false,
+        "isRoundedButtons": false,
+        "isLargeButtons": true,
+        "isGhostButtonBorder": true,
+        "underlinedLinks": false,
+        "isAnimatedOnScroll": false,
+        "isScrollToTopButton": false
+      },
+      "additionalSetColors": []
+    },
+    "path": "@PROJECT_PATH@",
+    "versionFirst": "6.4.0",
+    "siteFonts": [
+      {
+        "css": "'Host Grotesk', sans-serif",
+        "name": "Host Grotesk",
+        "url": "https://fonts.googleapis.com/css?family=Host+Grotesk:300,400,500,600,700,800,300i,400i,500i,600i,700i,800i"
+      }
+    ],
+    "imageResize": true,
+    "favicon": false,
+    "mbrsiteDomain": "rxmjia5iso",
+    "usedWebp": false,
+    "robotsSwitcher": false,
+    "sitemapSwitcher": false,
+    "sitemapSwitcherAuto": false,
+    "siteUrl": false,
+    "cookiesAlert": false,
+    "gdpr": false,
+    "uniqCompNum": 14,
+    "versionPublish": "6.4.0",
+    "screenshot": "screenshot.png",
+    "publishEditFolder": true
+  },
+  "pages": {
+    "index.html": {
+      "settings": {
+        "main": true,
+        "title": "CINAP",
+        "meta_descr": "The Caribbean International Network of Apostles & Prophets",
+        "header_custom": "",
+        "footer_custom": "",
+        "html_before": ""
+      },
+      "components": [
+        {
+          "alias": false,
+          "_styles": {
+            "position": "relative",
+            "z-index": "1000",
+            "width": "100%",
+            ":where(:is(.navbar-nav))": {
+              "margin": "0",
+              "padding": "0"
+            },
+            ":where(:is(.navbar-logo__img)), :where(:is(.navbar-toggler__icon))": {
+              "display": "block",
+              "max-width": "100%"
+            },
+            ":where(:is(.navbar-toggler))": {
+              "font": "inherit",
+              "color": "inherit",
+              "cursor": "pointer"
+            },
+            "@media (max-width: 991.98px)": {
+              ".navbar .navbar-collapse.show": {
+                "justify-content": "flex-start"
+              },
+              ".navbar .navbar-collapse.show > *": {
+                "flex-shrink": "0"
+              }
+            },
+            ".navbar": {
+              "position": "absolute",
+              "top": "0",
+              "left": "0",
+              "right": "0",
+              "min-height": "64px",
+              "padding": "0 !important",
+              "border": "0 !important",
+              "& when (@showLine)": {
+                "border-bottom": "1px solid @lineColor !important"
+              },
+              "border-radius": "0",
+              "background": "transparent !important",
+              "isolation": "isolate",
+              "&::before": {
+                "content": "\"\"",
+                "position": "absolute",
+                "inset": "0",
+                "z-index": "-1",
+                "background": "fade(@barColor, @barOpacity * 100%)",
+                "pointer-events": "none",
+                "& when (@barOpacity < 1)": {
+                  "-webkit-backdrop-filter": "blur(12px)",
+                  "backdrop-filter": "blur(12px)"
+                }
+              },
+              "box-shadow": "none !important",
+              "color": "#0c0c0c",
+              "transition": "transform 0.45s cubic-bezier(0.7, 0, 0.2, 1)",
+              "&.navbar-fixed-top": {
+                "position": "fixed"
+              },
+              "&[data-hidden]": {
+                "transform": "translateY(-101%)"
+              }
+            },
+            "body.rounded-canvas &, body.scaled &": {
+              ".navbar.navbar-fixed-top": {
+                "position": "absolute"
+              }
+            },
+            ".navbar .navbar__wrap": {
+              "max-width": "none",
+              "padding-left": "16px",
+              "padding-right": "16px",
+              "@media (min-width: 768px)": {
+                "padding-left": "32px",
+                "padding-right": "32px"
+              }
+            },
+            "@media (min-width: 768px)": {
+              ".navbar .navbar__wrap.container": {
+                "padding-left": "~\"calc(32px + (100% - 64px - 11 * clamp(12px, 1.6vw, 24px)) / 12 + clamp(12px, 1.6vw, 24px))\"",
+                "padding-right": "~\"calc(32px + (100% - 64px - 11 * clamp(12px, 1.6vw, 24px)) / 12 + clamp(12px, 1.6vw, 24px))\""
+              }
+            },
+            ".navbar__wrap": {
+              "position": "relative",
+              "display": "flex",
+              "flex-wrap": "nowrap",
+              "align-items": "center",
+              "justify-content": "space-between",
+              "gap": "16px",
+              "min-height": "64px"
+            },
+            ".navbar .navbar-brand": {
+              "display": "inline-flex",
+              "flex-shrink": "1",
+              "align-items": "center",
+              "gap": "12px",
+              "margin": "0 auto 0 0",
+              "padding": "0"
+            },
+            ".navbar .navbar-logo": {
+              "display": "inline-flex",
+              "align-self": "center",
+              "flex-shrink": "0"
+            },
+            ".navbar .navbar-logo__link": {
+              "display": "inline-flex"
+            },
+            ".navbar .navbar-logo__img": {
+              "display": "block",
+              "width": "auto"
+            },
+            ".navbar .navbar-caption": {
+              "color": "#0c0c0c",
+              "white-space": "normal",
+              "text-decoration": "none"
+            },
+            ".navbar-nav": {
+              "align-items": "center",
+              "gap": "6px",
+              "margin": "0 0 0 auto",
+              "padding": "0"
+            },
+            ".nav-item": {
+              "padding": "0 !important"
+            },
+            ".nav-link": {
+              "position": "relative",
+              "display": "inline-flex",
+              "align-items": "center",
+              "min-height": "44px",
+              "margin": "0 !important",
+              "padding": "0 12px !important",
+              "color": "#0c0c0c",
+              "white-space": "normal",
+              "&::before": {
+                "content": "\"\"",
+                "position": "absolute",
+                "left": "12px",
+                "right": "12px",
+                "bottom": "10px",
+                "height": "1px",
+                "background": "currentColor",
+                "transform": "scaleX(0)",
+                "transform-origin": "0 50%",
+                "transition": "transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1)",
+                "pointer-events": "none"
+              }
+            },
+            "@media (hover: hover)": {
+              ".navbar-nav > .nav-item > .nav-link:hover::before": {
+                "transform": "scaleX(1)"
+              },
+              ".navbar-nav .dropdown-item:hover": {
+                "color": "#0c0c0c",
+                "background-color": "fade(contrast(@submenuColor, #0c0c0c, #ffffff), 8%)"
+              }
+            },
+            ".dropdown-menu": {
+              "--bs-dropdown-color": "inherit",
+              "--bs-dropdown-bg": "transparent",
+              "--bs-dropdown-border-width": "0",
+              "--bs-dropdown-link-color": "inherit",
+              "--bs-dropdown-link-hover-color": "inherit",
+              "--bs-dropdown-link-hover-bg": "transparent",
+              "--bs-dropdown-link-active-color": "inherit",
+              "--bs-dropdown-link-active-bg": "transparent",
+              "min-width": "0",
+              "margin": "0",
+              "color": "#0c0c0c",
+              "text-align": "left"
+            },
+            ".navbar .dropdown > .dropdown-menu.show": {
+              "display": "flex"
+            },
+            "@media (min-width: 992px)": {
+              ".navbar .dropdown.open > .dropdown-menu": {
+                "display": "flex"
+              },
+              ".navbar .dropdown.open > .dropdown-toggle::after": {
+                "transform": "rotate(-90deg)"
+              },
+              ".navbar .navbar-collapse": {
+                "flex-grow": "1",
+                "align-items": "center",
+                "justify-content": "flex-end",
+                "gap": "18px"
+              },
+              ".navbar-nav .dropdown": {
+                "position": "relative"
+              },
+              ".navbar .dropdown > .dropdown-menu": {
+                "position": "absolute",
+                "top": "~\"calc(100% + 10px)\"",
+                "left": "0",
+                "right": "auto",
+                "padding": "6px 0",
+                "border": "0",
+                "border-radius": "0",
+                "background": "fade(@submenuColor, @submenuOpacity * 100%)",
+                "box-shadow": "none",
+                "& when (@submenuOpacity < 1)": {
+                  "-webkit-backdrop-filter": "blur(12px)",
+                  "backdrop-filter": "blur(12px)"
+                },
+                "&::before": {
+                  "content": "\"\"",
+                  "position": "absolute",
+                  "left": "0",
+                  "right": "0",
+                  "bottom": "100%",
+                  "height": "12px"
+                },
+                "width": "max-content",
+                "max-width": "~\"min(22rem, calc(100vw - 32px))\""
+              },
+              ".navbar .dropdown-menu > *": {
+                "position": "relative"
+              },
+              ".navbar .dropdown-menu > * + *::before": {
+                "content": "\"\"",
+                "position": "absolute",
+                "top": "0",
+                "left": "16px",
+                "right": "16px",
+                "border-top": "1px solid @lineColor",
+                "pointer-events": "none"
+              },
+              ".navbar-nav > .nav-item:last-child > .dropdown-menu": {
+                "left": "auto",
+                "right": "0"
+              },
+              ".navbar .dropdown-menu .dropdown > .dropdown-menu": {
+                "top": "-7px",
+                "left": "~\"calc(100% + 8px)\"",
+                "right": "auto",
+                "&::before": {
+                  "top": "0",
+                  "bottom": "0",
+                  "left": "auto",
+                  "right": "100%",
+                  "width": "12px",
+                  "height": "auto"
+                }
+              },
+              ".navbar-nav .dropdown-item": {
+                "min-height": "42px",
+                "padding": "0 16px !important"
+              },
+              ".navbar .dropdown-menu .dropdown > .dropdown-toggle::after": {
+                "margin": "0 -4px 0 auto",
+                "transform": "none"
+              },
+              ".navbar .dropdown-menu .dropdown.open > .dropdown-toggle::after, .navbar .dropdown-menu .dropdown > .dropdown-toggle.show::after": {
+                "transform": "rotate(180deg)"
+              },
+              ".navbar .navbar-nav": {
+                "flex-wrap": "wrap"
+              }
+            },
+            ".navbar-nav .dropdown-menu": {
+              "flex-direction": "column",
+              "gap": "0"
+            },
+            ".navbar-nav .dropdown-item": {
+              "position": "relative",
+              "display": "flex",
+              "align-items": "center",
+              "gap": "8px",
+              "width": "100%",
+              "margin": "0",
+              "border-radius": "0",
+              "color": "#0c0c0c",
+              "white-space": "normal",
+              "text-decoration": "none",
+              "transition": "background-color 0.3s",
+              "&:focus-visible": {
+                "outline-offset": "-2px"
+              }
+            },
+            ".navbar .dropdown-toggle::after": {
+              "content": "\"\"",
+              "flex": "none",
+              "position": "static",
+              "width": "10px",
+              "height": "10px",
+              "margin": "0 0 0 6px",
+              "border": "0",
+              "vertical-align": "middle",
+              "background": "currentColor",
+              "mask": "~\"url('data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27 fill=%27none%27 stroke=%27%23000%27 stroke-width=%271.6%27%3E%3Cpath d=%27M5 2.5 10.5 8 5 13.5%27/%3E%3C/svg%3E') center / contain no-repeat\"",
+              "transform": "rotate(90deg)",
+              "transition": "transform 0.35s cubic-bezier(0.7, 0, 0.2, 1)"
+            },
+            ".navbar .dropdown-toggle.show::after": {
+              "transform": "rotate(-90deg)"
+            },
+            ".navbar-buttons": {
+              "flex-shrink": "0",
+              "margin": "-0.6rem"
+            },
+            ".navbar-toggler": {
+              "display": "none",
+              "position": "relative",
+              "place-items": "center",
+              "flex": "none",
+              "align-self": "center",
+              "width": "44px",
+              "height": "44px",
+              "margin": "0",
+              "padding": "0",
+              "border": "1px solid @togglerColor",
+              "border-radius": "0",
+              "background": "transparent",
+              "color": "@togglerColor",
+              "box-shadow": "none !important",
+              ".navbar-toggler__icon": {
+                "width": "20px",
+                "height": "20px",
+                "fill": "none",
+                "stroke": "currentColor",
+                "stroke-width": "1.5"
+              }
+            },
+            ".navbar-toggler__close": {
+              "display": "none"
+            },
+            ".navbar.opened .navbar-toggler__open": {
+              "display": "none"
+            },
+            ".navbar.opened .navbar-toggler__close": {
+              "display": "block"
+            },
+            "@media (max-width: 991px)": {
+              ".navbar__wrap": {
+                "gap": "10px",
+                "min-height": "56px"
+              },
+              ".navbar": {
+                "min-height": "56px"
+              },
+              ".navbar .navbar-brand": {
+                "flex-shrink": "1",
+                "min-width": "0",
+                "margin-right": "auto"
+              },
+              ".nav-link::before": {
+                "display": "none"
+              },
+              ".navbar .navbar-buttons": {
+                "margin": "20px 0 28px",
+                "padding": "0 16px"
+              },
+              ".navbar-toggler": {
+                "display": "inline-grid"
+              },
+              ".navbar .navbar-collapse": {
+                "position": "absolute",
+                "top": "100%",
+                "left": "0",
+                "right": "0",
+                "max-height": "~\"calc(var(--l-screen) - 70px)\"",
+                "overflow-y": "auto",
+                "border-top": "1px solid @lineColor",
+                "border-bottom": "1px solid @lineColor",
+                "background": "fade(@menuColor, @menuOpacity * 100%)",
+                "color": "#0c0c0c",
+                "transition": "none",
+                "& when (@menuOpacity < 1)": {
+                  "-webkit-backdrop-filter": "blur(12px)",
+                  "backdrop-filter": "blur(12px)"
+                },
+                "overscroll-behavior": "contain"
+              },
+              "html:not(.is-builder):has(& .navbar-collapse.show), html:not(.is-builder):has(& .navbar-collapse.show) body": {
+                "overflow": "hidden"
+              },
+              ".navbar-nav": {
+                "align-items": "stretch",
+                "gap": "0",
+                "margin": "8px 16px 0"
+              },
+              ".navbar-nav .nav-link": {
+                "display": "flex",
+                "justify-content": "flex-start",
+                "min-height": "56px",
+                "padding": "0 4px !important",
+                "border-bottom": "1px solid @lineColor",
+                "color": "#0c0c0c"
+              },
+              ".navbar .dropdown > .dropdown-menu": {
+                "display": "none",
+                "position": "static",
+                "gap": "6px",
+                "margin": "6px 0 10px 12px",
+                "padding": "0",
+                "border": "0",
+                "border-radius": "0",
+                "background": "transparent",
+                "box-shadow": "none",
+                "transform": "none"
+              },
+              ".navbar .dropdown > .dropdown-menu.show, html.is-builder & .navbar .dropdown.open > .dropdown-menu": {
+                "display": "flex"
+              },
+              "html.is-builder & .navbar .dropdown.open > .dropdown-toggle::after": {
+                "transform": "rotate(-90deg)"
+              },
+              ".navbar-nav .dropdown-item": {
+                "min-height": "46px",
+                "padding": "0 16px !important",
+                "border": "1px solid @lineColor",
+                "background-color": "fade(@submenuColor, @submenuOpacity * 100%)",
+                "color": "#0c0c0c",
+                "white-space": "normal"
+              },
+              ".navbar-nav .nav-link.dropdown-toggle::after, .navbar-nav .dropdown-item.dropdown-toggle::after": {
+                "width": "12px",
+                "height": "12px",
+                "margin-left": "10px"
+              }
+            },
+            ".navbar .navbar-brand, .navbar .navbar-caption-wrap, .navbar .navbar-collapse, .navbar .navbar-nav, .navbar .nav-item": {
+              "min-width": "0"
+            },
+            ".navbar .navbar-caption, .navbar .nav-link, .navbar .dropdown-item": {
+              "white-space": "normal",
+              "overflow-wrap": "anywhere",
+              "max-width": "100%",
+              "min-width": "0"
+            }
+          },
+          "_name": "menu01",
+          "_sourceTheme": "originm5",
+          "_customHTML": "<section data-lc-v1=\"\" data-lc-section=\"menu01\" data-bs-version=\"5.1\" class=\"menu01 menu\" group=\"Menu\" plugins=\"DropDown,livecss-v1\" data-lc-menu=\"autohide\" always-top global once=\"menu\" not-draggable position-absolute>\n    <mbr-parameters>\n        <header>Bar</header>\n        <input type=\"checkbox\" title=\"Sticky\" name=\"sticky\" checked>\n        <input type=\"checkbox\" title=\"Full Width\" name=\"fullWidth\">\n        <input type=\"checkbox\" title=\"Hide on Scroll Down\" name=\"autoHide\" condition=\"sticky\">\n        <input type=\"color\" title=\"Color\" name=\"barColor\" value=\"#00b6bc\">\n        <input type=\"range\" title=\"Opacity\" name=\"barOpacity\" min=\"0\" max=\"1\" step=\"0.05\" value=\"1\">\n        <input type=\"checkbox\" title=\"Bottom Line\" name=\"showLine\">\n        <input type=\"color\" title=\"Line Color\" name=\"lineColor\" value=\"#fef4e5\">\n        <header>Brand</header>\n        <input type=\"checkbox\" title=\"Logo\" name=\"showLogo\" checked>\n        <input type=\"range\" title=\"Logo Size\" inline name=\"logoSize\" min=\"1\" max=\"6\" step=\"0.1\" value=\"2.8\" condition=\"showLogo\">\n        <input type=\"checkbox\" title=\"Name\" name=\"showBrand\" checked>\n        <header>Menu Items</header>\n        <input type=\"checkbox\" title=\"Menu Items\" name=\"showItems\" checked>\n        <input type=\"color\" title=\"Submenu Color\" name=\"submenuColor\" value=\"#ffffff\" condition=\"showItems\">\n        <input type=\"range\" title=\"Submenu Opacity\" name=\"submenuOpacity\" min=\"0\" max=\"1\" step=\"0.05\" value=\"1\" condition=\"showItems\">\n        <header>Button</header>\n        <input type=\"checkbox\" title=\"Button\" name=\"showButtons\" checked>\n        <header>Toggler</header>\n        <input type=\"color\" title=\"Color\" name=\"togglerColor\" value=\"#0c0c0c\">\n        <input type=\"color\" title=\"Mobile Menu Fill\" name=\"menuColor\" value=\"#fef4e5\">\n        <input type=\"range\" title=\"Mobile Menu Opacity\" name=\"menuOpacity\" min=\"0\" max=\"1\" step=\"0.05\" value=\"1\">\n    </mbr-parameters>\n    <nav class=\"navbar navbar-dropdown navbar-expand-lg\" mbr-class=\"{'navbar-fixed-top': sticky, 'is-autohide': sticky && autoHide}\">\n        <div class=\"navbar__wrap\" mbr-class=\"{'container': !fullWidth, 'container-fluid': fullWidth}\">\n            <div class=\"navbar-brand\">\n                <span mbr-if=\"showLogo\" class=\"navbar-logo\">\n                    \n                        <img class=\"navbar-logo__img\" src=\"@PROJECT_PATH@/assets/images/cinap-89x89.png\" alt=\"CINAP\" mbr-style=\"{'height': logoSize + 'rem'}\">\n                    \n                </span>\n                <span mbr-if=\"showBrand\" mbr-buttons mbr-theme-style=\"display-7\" class=\"navbar-caption-wrap\" data-toolbar=\"-mbrBtnMove,-mbrBtnAdd,-mbrBtnRemove,-iconFont\"><a class=\"navbar-caption text-primary\" href=\"index.html\" data-app-selector=\".navbar-caption\" data-app-placeholder=\"Type Text\">CINAP</a></span>\n            </div>\n            <div class=\"collapse navbar-collapse\" id=\"navbarSupportedContent\" mbr-if=\"showItems || showButtons\">\n                <ul mbr-menu class=\"navbar-nav nav-dropdown\" mbr-theme-style=\"display-4\" mbr-if=\"showItems\"><li class=\"nav-item\">\n                        <a class=\"nav-link link text-primary\" href=\"about.html\" data-app-selector=\".nav-link,.dropdown-item\" data-app-placeholder=\"Type Text\">About</a>\n                    </li>\n                    <li class=\"nav-item\">\n                        <a class=\"nav-link link text-primary\" href=\"leadership.html\" data-app-selector=\".nav-link,.dropdown-item\" data-app-placeholder=\"Type Text\">Leadership</a>\n                    </li>\n                    <li class=\"nav-item\">\n                        <a class=\"nav-link link text-primary\" href=\"affiliates.html\" data-app-selector=\".nav-link,.dropdown-item\" data-app-placeholder=\"Type Text\">Affiliates</a>\n                    </li>\n                    <li class=\"nav-item\">\n                        <a class=\"nav-link link text-primary\" href=\"contact.html\" data-app-selector=\".nav-link,.dropdown-item\" data-app-placeholder=\"Type Text\">Contact</a>\n                    </li></ul>\n                <div mbr-if=\"showButtons\" mbr-buttons mbr-theme-style=\"display-4\" class=\"navbar-buttons mbr-section-btn\"><a class=\"btn btn-primary-outline\" href=\"https://www.youtube.com/@CINAP246\" data-app-placeholder=\"Type Text\" target=\"_blank\">Watch Live!</a></div>\n            </div>\n            <button class=\"navbar-toggler\" type=\"button\" data-toggle=\"collapse\" data-bs-toggle=\"collapse\" data-target=\"#navbarSupportedContent\" data-bs-target=\"#navbarSupportedContent\" aria-controls=\"navbarSupportedContent\" aria-expanded=\"false\" aria-label=\"Toggle navigation\" mbr-if=\"showItems || showButtons\">\n                <svg class=\"navbar-toggler__icon navbar-toggler__open\" viewBox=\"0 0 20 20\" aria-hidden=\"true\"><path d=\"M2 6h16M2 14h16\"></path></svg>\n                <svg class=\"navbar-toggler__icon navbar-toggler__close\" viewBox=\"0 0 20 20\" aria-hidden=\"true\"><path d=\"M4 4l12 12M16 4L4 16\"></path></svg>\n            </button>\n        </div>\n    </nav>\n</section>",
+          "_cid": "vFp8tLe7TH",
+          "_anchor": "menu01-0",
+          "_protectedParams": [],
+          "_global": true,
+          "_once": "menu",
+          "_params": {}
+        },
+        {
+          "alias": false,
+          "_styles": {
+            "& when not (@fullScreen)": {
+              "padding-top": "(@paddingTop * 1rem)",
+              "padding-bottom": "(@paddingBottom * 1rem)"
+            },
+            "& when (@bg-type = 'image')": {
+              "background-image": "url(@bg-value)"
+            },
+            "& when (@bg-type = 'color')": {
+              "background-color": "@bg-value"
+            },
+            ".mbr-fallback-image.disabled": {
+              "display": "none"
+            },
+            ".mbr-fallback-image": {
+              "display": "block",
+              "background-size": "cover",
+              "background-position": "center center",
+              "width": "100%",
+              "height": "100%",
+              "position": "absolute",
+              "top": "0",
+              "& when (@bg-type = 'video')": {
+                "background-image": "url(@fallBackImage)"
+              }
+            },
+            ".mbr-section-title": {
+              "color": "#fef4e5"
+            },
+            ".mbr-text, .mbr-section-btn": {
+              "color": "#fef4e5"
+            },
+            ".mbr-section-subtitle": {
+              "color": "#00b6bc"
+            }
+          },
+          "_name": "header1",
+          "_sourceTheme": "mobirise5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"header1\" group=\"Headers\" data-bg-video=\"{{bg.type == 'video' && bg.value.url}}\" mbr-class=\"{\n    'mbr-fullscreen': fullScreen,\n    'mbr-parallax-background': bg.parallax}\">\n\n    <mbr-parameters>\n        <header>Size</header>\n        <input type=\"checkbox\" title=\"Full Screen\" name=\"fullScreen\" checked>\n        <input type=\"checkbox\" title=\"Full Width\" name=\"fullWidth\">\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" step=\"1\" value=\"6\" condition=\"fullScreen == false\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" step=\"1\" value=\"6\" condition=\"fullScreen == false\">\n\n        <input type=\"range\" inline name=\"textWidth\" title=\"Width\" min=\"4\" max=\"12\" value=\"5\" step=\"1\">\n        <select title=\"Align\" name=\"contentAlign\">\n            <option value selected>Left</option>\n            <option value=\"justify-content-center\">Center</option>\n            <option value=\"justify-content-end\">Right</option>\n        </select>\n        <header>Show/Hide</header>\n        <input type=\"checkbox\" title=\"Title\" name=\"showTitle\" checked>\n        <input type=\"checkbox\" title=\"Subtitle\" name=\"showSubitle\" checked>\n        <input type=\"checkbox\" title=\"Text\" name=\"showText\" checked>\n        <input type=\"checkbox\" title=\"Buttons\" name=\"showButtons\">\n        <header>Background</header>\n        <fieldset type=\"background\" name=\"bg\" parallax>\n            <input type=\"image\" title=\"Image\" value=\"@PROJECT_PATH@/assets/images/bridgetown-588x521.jpg\" selected parallax>\n            <input type=\"color\" title=\"Color\" value=\"#fafafa\">\n            <input type=\"video\" title=\"Video\" value=\"https://vimeo.com/428046504\">\n        </fieldset>\n        <header condition=\"bg.type === 'video'\">Fallback Image</header>\n        <input type=\"image\" title=\"Fallback Image\" value=\"../_images/background13.jpg\" name=\"fallBackImage\" condition=\"bg.type === 'video'\">\n        <input type=\"checkbox\" title=\"Overlay\" name=\"overlay\" condition=\"bg.type !== 'color'\" checked>\n        <input type=\"color\" title=\"Overlay Color\" name=\"overlayColor\" value=\"#003a64\" condition=\"overlay && bg.type !== 'color'\">\n        <input type=\"range\" inline title=\"Opacity\" name=\"overlayOpacity\" min=\"0\" max=\"1\" step=\"0.1\" value=\"0.6\" condition=\"overlay && bg.type !== 'color'\">\n    </mbr-parameters>\n\n    <div class=\"mbr-fallback-image disabled\" mbr-if=\"bg.type == 'video'\"></div>\n    <div class=\"mbr-overlay\" mbr-if=\"overlay && bg.type !== 'color'\" opacity=\"{{overlayOpacity}}\" bg-color=\"{{overlayColor}}\"></div>\n\n    <div class mbr-class=\"{'container': !fullWidth, 'container-fluid': fullWidth}\">\n        <div class=\"row {{contentAlign}}\">\n            <div class=\"col-12 col-lg-{{textWidth}}\">\n                <h1 class=\"mbr-section-title mbr-fonts-style mb-3\" data-app-selector=\".mbr-section-title\" mbr-theme-style=\"display-2\" mbr-if=\"showTitle\"><b>Welcome!</b></h1>\n                <h2 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\" mbr-if=\"showSubitle\">\n                        THE CARIBBEAN INTERNATIONAL NETWORK OF APOSTLES &amp; PROPHETS</h2>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">\n                    Welcome to the official website of the Caribbean International Network of Apostles &amp; Prophets</p>\n                <div mbr-buttons mbr-theme-style=\"display-4\" class=\"mbr-section-btn mt-3\" mbr-if=\"showButtons\"><a class=\"btn btn-secondary\" href=\"https://mobiri.se\" data-app-placeholder=\"Type Text\">Create Website</a></div>\n            </div>\n        </div>\n    </div>\n</section>",
+          "_cid": "vFp8UAxQMx",
+          "_anchor": "header1-1",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {}
+        }
+      ]
+    },
+    "contact.html": {
+      "settings": {
+        "title": "Contact",
+        "order": "4",
+        "meta_descr": "Contact"
+      },
+      "components": [
+        {
+          "alias": false,
+          "_styles": {
+            "position": "relative",
+            "z-index": "1000",
+            "width": "100%",
+            ":where(:is(.navbar-nav))": {
+              "margin": "0",
+              "padding": "0"
+            },
+            ":where(:is(.navbar-logo__img)), :where(:is(.navbar-toggler__icon))": {
+              "display": "block",
+              "max-width": "100%"
+            },
+            ":where(:is(.navbar-toggler))": {
+              "font": "inherit",
+              "color": "inherit",
+              "cursor": "pointer"
+            },
+            "@media (max-width: 991.98px)": {
+              ".navbar .navbar-collapse.show": {
+                "justify-content": "flex-start"
+              },
+              ".navbar .navbar-collapse.show > *": {
+                "flex-shrink": "0"
+              }
+            },
+            ".navbar": {
+              "position": "absolute",
+              "top": "0",
+              "left": "0",
+              "right": "0",
+              "min-height": "64px",
+              "padding": "0 !important",
+              "border": "0 !important",
+              "& when (@showLine)": {
+                "border-bottom": "1px solid @lineColor !important"
+              },
+              "border-radius": "0",
+              "background": "transparent !important",
+              "isolation": "isolate",
+              "&::before": {
+                "content": "\"\"",
+                "position": "absolute",
+                "inset": "0",
+                "z-index": "-1",
+                "background": "fade(@barColor, @barOpacity * 100%)",
+                "pointer-events": "none",
+                "& when (@barOpacity < 1)": {
+                  "-webkit-backdrop-filter": "blur(12px)",
+                  "backdrop-filter": "blur(12px)"
+                }
+              },
+              "box-shadow": "none !important",
+              "color": "#0c0c0c",
+              "transition": "transform 0.45s cubic-bezier(0.7, 0, 0.2, 1)",
+              "&.navbar-fixed-top": {
+                "position": "fixed"
+              },
+              "&[data-hidden]": {
+                "transform": "translateY(-101%)"
+              }
+            },
+            "body.rounded-canvas &, body.scaled &": {
+              ".navbar.navbar-fixed-top": {
+                "position": "absolute"
+              }
+            },
+            ".navbar .navbar__wrap": {
+              "max-width": "none",
+              "padding-left": "16px",
+              "padding-right": "16px",
+              "@media (min-width: 768px)": {
+                "padding-left": "32px",
+                "padding-right": "32px"
+              }
+            },
+            "@media (min-width: 768px)": {
+              ".navbar .navbar__wrap.container": {
+                "padding-left": "~\"calc(32px + (100% - 64px - 11 * clamp(12px, 1.6vw, 24px)) / 12 + clamp(12px, 1.6vw, 24px))\"",
+                "padding-right": "~\"calc(32px + (100% - 64px - 11 * clamp(12px, 1.6vw, 24px)) / 12 + clamp(12px, 1.6vw, 24px))\""
+              }
+            },
+            ".navbar__wrap": {
+              "position": "relative",
+              "display": "flex",
+              "flex-wrap": "nowrap",
+              "align-items": "center",
+              "justify-content": "space-between",
+              "gap": "16px",
+              "min-height": "64px"
+            },
+            ".navbar .navbar-brand": {
+              "display": "inline-flex",
+              "flex-shrink": "1",
+              "align-items": "center",
+              "gap": "12px",
+              "margin": "0 auto 0 0",
+              "padding": "0"
+            },
+            ".navbar .navbar-logo": {
+              "display": "inline-flex",
+              "align-self": "center",
+              "flex-shrink": "0"
+            },
+            ".navbar .navbar-logo__link": {
+              "display": "inline-flex"
+            },
+            ".navbar .navbar-logo__img": {
+              "display": "block",
+              "width": "auto"
+            },
+            ".navbar .navbar-caption": {
+              "color": "#0c0c0c",
+              "white-space": "normal",
+              "text-decoration": "none"
+            },
+            ".navbar-nav": {
+              "align-items": "center",
+              "gap": "6px",
+              "margin": "0 0 0 auto",
+              "padding": "0"
+            },
+            ".nav-item": {
+              "padding": "0 !important"
+            },
+            ".nav-link": {
+              "position": "relative",
+              "display": "inline-flex",
+              "align-items": "center",
+              "min-height": "44px",
+              "margin": "0 !important",
+              "padding": "0 12px !important",
+              "color": "#0c0c0c",
+              "white-space": "normal",
+              "&::before": {
+                "content": "\"\"",
+                "position": "absolute",
+                "left": "12px",
+                "right": "12px",
+                "bottom": "10px",
+                "height": "1px",
+                "background": "currentColor",
+                "transform": "scaleX(0)",
+                "transform-origin": "0 50%",
+                "transition": "transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1)",
+                "pointer-events": "none"
+              }
+            },
+            "@media (hover: hover)": {
+              ".navbar-nav > .nav-item > .nav-link:hover::before": {
+                "transform": "scaleX(1)"
+              },
+              ".navbar-nav .dropdown-item:hover": {
+                "color": "#0c0c0c",
+                "background-color": "fade(contrast(@submenuColor, #0c0c0c, #ffffff), 8%)"
+              }
+            },
+            ".dropdown-menu": {
+              "--bs-dropdown-color": "inherit",
+              "--bs-dropdown-bg": "transparent",
+              "--bs-dropdown-border-width": "0",
+              "--bs-dropdown-link-color": "inherit",
+              "--bs-dropdown-link-hover-color": "inherit",
+              "--bs-dropdown-link-hover-bg": "transparent",
+              "--bs-dropdown-link-active-color": "inherit",
+              "--bs-dropdown-link-active-bg": "transparent",
+              "min-width": "0",
+              "margin": "0",
+              "color": "#0c0c0c",
+              "text-align": "left"
+            },
+            ".navbar .dropdown > .dropdown-menu.show": {
+              "display": "flex"
+            },
+            "@media (min-width: 992px)": {
+              ".navbar .dropdown.open > .dropdown-menu": {
+                "display": "flex"
+              },
+              ".navbar .dropdown.open > .dropdown-toggle::after": {
+                "transform": "rotate(-90deg)"
+              },
+              ".navbar .navbar-collapse": {
+                "flex-grow": "1",
+                "align-items": "center",
+                "justify-content": "flex-end",
+                "gap": "18px"
+              },
+              ".navbar-nav .dropdown": {
+                "position": "relative"
+              },
+              ".navbar .dropdown > .dropdown-menu": {
+                "position": "absolute",
+                "top": "~\"calc(100% + 10px)\"",
+                "left": "0",
+                "right": "auto",
+                "padding": "6px 0",
+                "border": "0",
+                "border-radius": "0",
+                "background": "fade(@submenuColor, @submenuOpacity * 100%)",
+                "box-shadow": "none",
+                "& when (@submenuOpacity < 1)": {
+                  "-webkit-backdrop-filter": "blur(12px)",
+                  "backdrop-filter": "blur(12px)"
+                },
+                "&::before": {
+                  "content": "\"\"",
+                  "position": "absolute",
+                  "left": "0",
+                  "right": "0",
+                  "bottom": "100%",
+                  "height": "12px"
+                },
+                "width": "max-content",
+                "max-width": "~\"min(22rem, calc(100vw - 32px))\""
+              },
+              ".navbar .dropdown-menu > *": {
+                "position": "relative"
+              },
+              ".navbar .dropdown-menu > * + *::before": {
+                "content": "\"\"",
+                "position": "absolute",
+                "top": "0",
+                "left": "16px",
+                "right": "16px",
+                "border-top": "1px solid @lineColor",
+                "pointer-events": "none"
+              },
+              ".navbar-nav > .nav-item:last-child > .dropdown-menu": {
+                "left": "auto",
+                "right": "0"
+              },
+              ".navbar .dropdown-menu .dropdown > .dropdown-menu": {
+                "top": "-7px",
+                "left": "~\"calc(100% + 8px)\"",
+                "right": "auto",
+                "&::before": {
+                  "top": "0",
+                  "bottom": "0",
+                  "left": "auto",
+                  "right": "100%",
+                  "width": "12px",
+                  "height": "auto"
+                }
+              },
+              ".navbar-nav .dropdown-item": {
+                "min-height": "42px",
+                "padding": "0 16px !important"
+              },
+              ".navbar .dropdown-menu .dropdown > .dropdown-toggle::after": {
+                "margin": "0 -4px 0 auto",
+                "transform": "none"
+              },
+              ".navbar .dropdown-menu .dropdown.open > .dropdown-toggle::after, .navbar .dropdown-menu .dropdown > .dropdown-toggle.show::after": {
+                "transform": "rotate(180deg)"
+              },
+              ".navbar .navbar-nav": {
+                "flex-wrap": "wrap"
+              }
+            },
+            ".navbar-nav .dropdown-menu": {
+              "flex-direction": "column",
+              "gap": "0"
+            },
+            ".navbar-nav .dropdown-item": {
+              "position": "relative",
+              "display": "flex",
+              "align-items": "center",
+              "gap": "8px",
+              "width": "100%",
+              "margin": "0",
+              "border-radius": "0",
+              "color": "#0c0c0c",
+              "white-space": "normal",
+              "text-decoration": "none",
+              "transition": "background-color 0.3s",
+              "&:focus-visible": {
+                "outline-offset": "-2px"
+              }
+            },
+            ".navbar .dropdown-toggle::after": {
+              "content": "\"\"",
+              "flex": "none",
+              "position": "static",
+              "width": "10px",
+              "height": "10px",
+              "margin": "0 0 0 6px",
+              "border": "0",
+              "vertical-align": "middle",
+              "background": "currentColor",
+              "mask": "~\"url('data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27 fill=%27none%27 stroke=%27%23000%27 stroke-width=%271.6%27%3E%3Cpath d=%27M5 2.5 10.5 8 5 13.5%27/%3E%3C/svg%3E') center / contain no-repeat\"",
+              "transform": "rotate(90deg)",
+              "transition": "transform 0.35s cubic-bezier(0.7, 0, 0.2, 1)"
+            },
+            ".navbar .dropdown-toggle.show::after": {
+              "transform": "rotate(-90deg)"
+            },
+            ".navbar-buttons": {
+              "flex-shrink": "0",
+              "margin": "-0.6rem"
+            },
+            ".navbar-toggler": {
+              "display": "none",
+              "position": "relative",
+              "place-items": "center",
+              "flex": "none",
+              "align-self": "center",
+              "width": "44px",
+              "height": "44px",
+              "margin": "0",
+              "padding": "0",
+              "border": "1px solid @togglerColor",
+              "border-radius": "0",
+              "background": "transparent",
+              "color": "@togglerColor",
+              "box-shadow": "none !important",
+              ".navbar-toggler__icon": {
+                "width": "20px",
+                "height": "20px",
+                "fill": "none",
+                "stroke": "currentColor",
+                "stroke-width": "1.5"
+              }
+            },
+            ".navbar-toggler__close": {
+              "display": "none"
+            },
+            ".navbar.opened .navbar-toggler__open": {
+              "display": "none"
+            },
+            ".navbar.opened .navbar-toggler__close": {
+              "display": "block"
+            },
+            "@media (max-width: 991px)": {
+              ".navbar__wrap": {
+                "gap": "10px",
+                "min-height": "56px"
+              },
+              ".navbar": {
+                "min-height": "56px"
+              },
+              ".navbar .navbar-brand": {
+                "flex-shrink": "1",
+                "min-width": "0",
+                "margin-right": "auto"
+              },
+              ".nav-link::before": {
+                "display": "none"
+              },
+              ".navbar .navbar-buttons": {
+                "margin": "20px 0 28px",
+                "padding": "0 16px"
+              },
+              ".navbar-toggler": {
+                "display": "inline-grid"
+              },
+              ".navbar .navbar-collapse": {
+                "position": "absolute",
+                "top": "100%",
+                "left": "0",
+                "right": "0",
+                "max-height": "~\"calc(var(--l-screen) - 70px)\"",
+                "overflow-y": "auto",
+                "border-top": "1px solid @lineColor",
+                "border-bottom": "1px solid @lineColor",
+                "background": "fade(@menuColor, @menuOpacity * 100%)",
+                "color": "#0c0c0c",
+                "transition": "none",
+                "& when (@menuOpacity < 1)": {
+                  "-webkit-backdrop-filter": "blur(12px)",
+                  "backdrop-filter": "blur(12px)"
+                },
+                "overscroll-behavior": "contain"
+              },
+              "html:not(.is-builder):has(& .navbar-collapse.show), html:not(.is-builder):has(& .navbar-collapse.show) body": {
+                "overflow": "hidden"
+              },
+              ".navbar-nav": {
+                "align-items": "stretch",
+                "gap": "0",
+                "margin": "8px 16px 0"
+              },
+              ".navbar-nav .nav-link": {
+                "display": "flex",
+                "justify-content": "flex-start",
+                "min-height": "56px",
+                "padding": "0 4px !important",
+                "border-bottom": "1px solid @lineColor",
+                "color": "#0c0c0c"
+              },
+              ".navbar .dropdown > .dropdown-menu": {
+                "display": "none",
+                "position": "static",
+                "gap": "6px",
+                "margin": "6px 0 10px 12px",
+                "padding": "0",
+                "border": "0",
+                "border-radius": "0",
+                "background": "transparent",
+                "box-shadow": "none",
+                "transform": "none"
+              },
+              ".navbar .dropdown > .dropdown-menu.show, html.is-builder & .navbar .dropdown.open > .dropdown-menu": {
+                "display": "flex"
+              },
+              "html.is-builder & .navbar .dropdown.open > .dropdown-toggle::after": {
+                "transform": "rotate(-90deg)"
+              },
+              ".navbar-nav .dropdown-item": {
+                "min-height": "46px",
+                "padding": "0 16px !important",
+                "border": "1px solid @lineColor",
+                "background-color": "fade(@submenuColor, @submenuOpacity * 100%)",
+                "color": "#0c0c0c",
+                "white-space": "normal"
+              },
+              ".navbar-nav .nav-link.dropdown-toggle::after, .navbar-nav .dropdown-item.dropdown-toggle::after": {
+                "width": "12px",
+                "height": "12px",
+                "margin-left": "10px"
+              }
+            },
+            ".navbar .navbar-brand, .navbar .navbar-caption-wrap, .navbar .navbar-collapse, .navbar .navbar-nav, .navbar .nav-item": {
+              "min-width": "0"
+            },
+            ".navbar .navbar-caption, .navbar .nav-link, .navbar .dropdown-item": {
+              "white-space": "normal",
+              "overflow-wrap": "anywhere",
+              "max-width": "100%",
+              "min-width": "0"
+            }
+          },
+          "_name": "menu01",
+          "_sourceTheme": "originm5",
+          "_customHTML": "<section data-lc-v1=\"\" data-lc-section=\"menu01\" data-bs-version=\"5.1\" class=\"menu01 menu\" group=\"Menu\" plugins=\"DropDown,livecss-v1\" data-lc-menu=\"autohide\" always-top global once=\"menu\" not-draggable position-absolute>\n    <mbr-parameters>\n        <header>Bar</header>\n        <input type=\"checkbox\" title=\"Sticky\" name=\"sticky\" checked>\n        <input type=\"checkbox\" title=\"Full Width\" name=\"fullWidth\">\n        <input type=\"checkbox\" title=\"Hide on Scroll Down\" name=\"autoHide\" condition=\"sticky\">\n        <input type=\"color\" title=\"Color\" name=\"barColor\" value=\"#00b6bc\">\n        <input type=\"range\" title=\"Opacity\" name=\"barOpacity\" min=\"0\" max=\"1\" step=\"0.05\" value=\"1\">\n        <input type=\"checkbox\" title=\"Bottom Line\" name=\"showLine\">\n        <input type=\"color\" title=\"Line Color\" name=\"lineColor\" value=\"#fef4e5\">\n        <header>Brand</header>\n        <input type=\"checkbox\" title=\"Logo\" name=\"showLogo\" checked>\n        <input type=\"range\" title=\"Logo Size\" inline name=\"logoSize\" min=\"1\" max=\"6\" step=\"0.1\" value=\"2.8\" condition=\"showLogo\">\n        <input type=\"checkbox\" title=\"Name\" name=\"showBrand\" checked>\n        <header>Menu Items</header>\n        <input type=\"checkbox\" title=\"Menu Items\" name=\"showItems\" checked>\n        <input type=\"color\" title=\"Submenu Color\" name=\"submenuColor\" value=\"#ffffff\" condition=\"showItems\">\n        <input type=\"range\" title=\"Submenu Opacity\" name=\"submenuOpacity\" min=\"0\" max=\"1\" step=\"0.05\" value=\"1\" condition=\"showItems\">\n        <header>Button</header>\n        <input type=\"checkbox\" title=\"Button\" name=\"showButtons\" checked>\n        <header>Toggler</header>\n        <input type=\"color\" title=\"Color\" name=\"togglerColor\" value=\"#0c0c0c\">\n        <input type=\"color\" title=\"Mobile Menu Fill\" name=\"menuColor\" value=\"#fef4e5\">\n        <input type=\"range\" title=\"Mobile Menu Opacity\" name=\"menuOpacity\" min=\"0\" max=\"1\" step=\"0.05\" value=\"1\">\n    </mbr-parameters>\n    <nav class=\"navbar navbar-dropdown navbar-expand-lg\" mbr-class=\"{'navbar-fixed-top': sticky, 'is-autohide': sticky && autoHide}\">\n        <div class=\"navbar__wrap\" mbr-class=\"{'container': !fullWidth, 'container-fluid': fullWidth}\">\n            <div class=\"navbar-brand\">\n                <span mbr-if=\"showLogo\" class=\"navbar-logo\">\n                    \n                        <img class=\"navbar-logo__img\" src=\"@PROJECT_PATH@/assets/images/cinap-89x89.png\" alt=\"CINAP\" mbr-style=\"{'height': logoSize + 'rem'}\">\n                    \n                </span>\n                <span mbr-if=\"showBrand\" mbr-buttons mbr-theme-style=\"display-7\" class=\"navbar-caption-wrap\" data-toolbar=\"-mbrBtnMove,-mbrBtnAdd,-mbrBtnRemove,-iconFont\"><a class=\"navbar-caption text-primary\" href=\"index.html\" data-app-selector=\".navbar-caption\" data-app-placeholder=\"Type Text\">CINAP</a></span>\n            </div>\n            <div class=\"collapse navbar-collapse\" id=\"navbarSupportedContent\" mbr-if=\"showItems || showButtons\">\n                <ul mbr-menu class=\"navbar-nav nav-dropdown\" mbr-theme-style=\"display-4\" mbr-if=\"showItems\"><li class=\"nav-item\">\n                        <a class=\"nav-link link text-primary\" href=\"about.html\" data-app-selector=\".nav-link,.dropdown-item\" data-app-placeholder=\"Type Text\">About</a>\n                    </li>\n                    <li class=\"nav-item\">\n                        <a class=\"nav-link link text-primary\" href=\"leadership.html\" data-app-selector=\".nav-link,.dropdown-item\" data-app-placeholder=\"Type Text\">Leadership</a>\n                    </li>\n                    <li class=\"nav-item\">\n                        <a class=\"nav-link link text-primary\" href=\"affiliates.html\" data-app-selector=\".nav-link,.dropdown-item\" data-app-placeholder=\"Type Text\">Affiliates</a>\n                    </li>\n                    <li class=\"nav-item\">\n                        <a class=\"nav-link link text-primary\" href=\"contact.html\" data-app-selector=\".nav-link,.dropdown-item\" data-app-placeholder=\"Type Text\">Contact</a>\n                    </li></ul>\n                <div mbr-if=\"showButtons\" mbr-buttons mbr-theme-style=\"display-4\" class=\"navbar-buttons mbr-section-btn\"><a class=\"btn btn-primary-outline\" href=\"https://www.youtube.com/@CINAP246\" data-app-placeholder=\"Type Text\" target=\"_blank\">Watch Live!</a></div>\n            </div>\n            <button class=\"navbar-toggler\" type=\"button\" data-toggle=\"collapse\" data-bs-toggle=\"collapse\" data-target=\"#navbarSupportedContent\" data-bs-target=\"#navbarSupportedContent\" aria-controls=\"navbarSupportedContent\" aria-expanded=\"false\" aria-label=\"Toggle navigation\" mbr-if=\"showItems || showButtons\">\n                <svg class=\"navbar-toggler__icon navbar-toggler__open\" viewBox=\"0 0 20 20\" aria-hidden=\"true\"><path d=\"M2 6h16M2 14h16\"></path></svg>\n                <svg class=\"navbar-toggler__icon navbar-toggler__close\" viewBox=\"0 0 20 20\" aria-hidden=\"true\"><path d=\"M4 4l12 12M16 4L4 16\"></path></svg>\n            </button>\n        </div>\n    </nav>\n</section>",
+          "_cid": "vFph0qalNE",
+          "_protectedParams": [],
+          "_global": true,
+          "_once": "menu",
+          "_params": {},
+          "_anchor": "menu01-c"
+        },
+        {
+          "alias": false,
+          "_styles": {
+            "background-size": "cover",
+            "background-position": "center",
+            "position": "relative",
+            "& > :where(.ct)": {
+              "position": "relative"
+            },
+            "& when (@bg-type = 'color')": {
+              "background-color": "@bg-value"
+            },
+            "& when (@bg-type = 'image')": {
+              "background-image": "url(@bg-value)"
+            },
+            ".mbr-overlay": {
+              "position": "absolute",
+              "inset": "0",
+              "z-index": "0",
+              "pointer-events": "none"
+            },
+            ".mbr-fallback-image.disabled": {
+              "display": "none"
+            },
+            ".mbr-fallback-image": {
+              "position": "absolute",
+              "inset": "0",
+              "background-size": "cover",
+              "background-position": "center",
+              "& when (@bg-type = 'video')": {
+                "background-image": "url(@fallBackImage)"
+              }
+            },
+            "padding-top": "~\"calc(@{paddingTop} * clamp(0.6rem, 1.2vw, 1rem))\"",
+            "padding-bottom": "~\"calc(@{paddingBottom} * clamp(0.6rem, 1.2vw, 1rem))\"",
+            ".ct": {
+              "display": "grid",
+              "grid-template-columns": "repeat(12, minmax(0, 1fr))",
+              "gap": "48px ~\"clamp(12px, 1.6vw, 24px)\""
+            },
+            ".ct__copy": {
+              "grid-column": "~\"1 / 6\""
+            },
+            ".ct__lines": {
+              "grid-column": "~\"7 / 13\"",
+              "display": "grid",
+              "align-content": "start"
+            },
+            "& when (@showTitle = false) and (@showText = false)": {
+              ".ct__lines": {
+                "grid-column": "~\"1 / -1\""
+              }
+            },
+            ".mbr-section-title": {
+              "margin": "0",
+              "color": "#0c0c0c"
+            },
+            ".ct__lead-box": {
+              "max-width": "28em",
+              "margin-top": "22px"
+            },
+            ".mbr-section-subtitle": {
+              "margin": "0",
+              "color": "#0c0c0c"
+            },
+            ".ct__line": {
+              "padding-block": "18px",
+              "border-bottom": "1px solid @lineColor",
+              "&:first-child": {
+                "padding-top": "0"
+              },
+              "&:last-child": {
+                "border-bottom": "0"
+              }
+            },
+            ".ct__line-in": {
+              "position": "relative",
+              "display": "grid",
+              "gap": "4px"
+            },
+            ".ct__key": {
+              "color": "#0c0c0c"
+            },
+            ".ct__value": {
+              "margin": "0",
+              "color": "#0c0c0c"
+            },
+            "@media (max-width: 991.98px)": {
+              ".ct__copy, .ct__lines": {
+                "grid-column": "~\"1 / -1\""
+              }
+            },
+            "@supports (animation-timeline: view())": {
+              "@media (prefers-reduced-motion: no-preference)": {
+                ":where(:has(> [data-lc-motion~=\"say\"]))": {
+                  "animation": "lc-m-seen linear, lc-m-live linear",
+                  "animation-timeline": "view(), view()",
+                  "animation-range": "cover ~\"calc(var(--l-screen) * .12)\" cover ~\"calc(100% - 1px)\", cover 0% cover ~\"calc(100% - 1px)\""
+                },
+                ":where([data-lc-motion~=\"say\"])": {
+                  "animation": "var(--lc-seen-on, acc-motion-say 0.9s cubic-bezier(0.3333, 1, 0.6667, 1) both) var(--lc-seen-off, var(--lc-live-on, acc-motion-say 0.9s cubic-bezier(0.3333, 1, 0.6667, 1) both paused) var(--lc-live-off, none))"
+                }
+              }
+            },
+            "@keyframes acc-motion-say": {
+              "0%": {
+                "translate": "0 0.3em",
+                "opacity": "0"
+              },
+              "100%": {
+                "translate": "0 0",
+                "opacity": "1"
+              }
+            }
+          },
+          "_name": "contacts04",
+          "_sourceTheme": "originm5",
+          "_customHTML": "<section plugins=\"livecss-v1\" data-lc-v1=\"\" data-lc-section=\"contacts04\" data-bs-version=\"5.1\" data-bg-video=\"{{bg.type === 'video' && bg.value.url}}\" class=\"contacts04\" group=\"Contact\" mbr-class=\"{'mbr-parallax-background': bg.parallax}\">\n    <mbr-parameters>\n        <header>Size</header>\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" step=\"1\" value=\"8\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" step=\"1\" value=\"8\">\n        <input type=\"checkbox\" title=\"Full Width\" name=\"fullWidth\">\n        <header>Show/Hide</header>\n        <input type=\"checkbox\" title=\"Title\" name=\"showTitle\" checked>\n        <input type=\"checkbox\" title=\"Text\" name=\"showText\" checked>\n        <header>Contacts</header>\n        <input type=\"color\" title=\"Line Color\" name=\"lineColor\" value=\"#444444\">\n        <header>Background</header>\n        <fieldset type=\"background\" name=\"bg\" parallax>\n            <input type=\"image\" title=\"Image\" value=\"../_images/placeholder.jpg\" parallax>\n            <input type=\"color\" title=\"Color\" value=\"#acd6fe\" selected>\n            <input type=\"video\" title=\"Video\" value=\"https://vimeo.com/428046504\">\n        </fieldset>\n        <input type=\"image\" title=\"Fallback Image\" name=\"fallBackImage\" value=\"../_images/placeholder.jpg\" condition=\"bg.type === 'video'\">\n        <input type=\"checkbox\" title=\"Overlay\" name=\"overlay\" condition=\"bg.type !== 'color'\">\n        <input type=\"color\" title=\"Overlay Color\" name=\"overlayColor\" value=\"#0c0c0c\" condition=\"overlay && bg.type !== 'color'\">\n        <input type=\"range\" title=\"Overlay Opacity\" name=\"overlayOpacity\" min=\"0\" max=\"1\" step=\"0.1\" value=\"0.5\" condition=\"overlay && bg.type !== 'color'\">\n    </mbr-parameters>\n    <div class=\"mbr-fallback-image disabled\" mbr-if=\"bg.type === 'video'\"></div>\n    <div class=\"mbr-overlay\" mbr-if=\"overlay && bg.type !== 'color'\" mbr-style=\"{'opacity': overlayOpacity, 'background-color': overlayColor}\"></div>\n    <div class=\"ct\" mbr-class=\"{'container': !fullWidth, 'container-fluid': fullWidth}\">\n        <div class=\"ct__copy\" mbr-if=\"showTitle || showText\">\n            <h2 class=\"mbr-section-title mbr-fonts-style\" mbr-theme-style=\"display-2\" data-app-selector=\".mbr-section-title\" data-lc-motion=\"say\" mbr-if=\"showTitle\">Contact Us</h2>\n            <div class=\"ct__lead-box display-7\" mbr-if=\"showText\">\n                <p class=\"mbr-section-subtitle mbr-fonts-style\" mbr-theme-style=\"display-7\" data-app-selector=\".mbr-section-subtitle\" data-lc-motion=\"head\">Write about a project, a question or anything else. We usually answer within one working day.</p>\n            </div>\n        </div>\n        <div class=\"ct__lines\">\n                <div class=\"ct__line item features-without-image\">\n                    <div class=\"item-wrapper ct__line-in\">\n                        <span class=\"ct__key mbr-fonts-style\" mbr-text mbr-theme-style=\"display-4\" data-app-selector=\".ct__key\">Email</span>\n                        <p class=\"ct__value mbr-fonts-style\" mbr-theme-style=\"display-5\" data-app-selector=\".ct__value\"><a class=\"text-primary\" href=\"mailto:test@email.com\">cinapnetwork246@gmail.com</a></p>\n                    </div>\n                </div>\n                <div class=\"ct__line item features-without-image\">\n                    <div class=\"item-wrapper ct__line-in\">\n                        <span class=\"ct__key mbr-fonts-style\" mbr-text mbr-theme-style=\"display-4\" data-app-selector=\".ct__key\">Telephone</span>\n                        <p class=\"ct__value mbr-fonts-style\" mbr-theme-style=\"display-5\" data-app-selector=\".ct__value\">1-246-835-6281</p>\n                    </div>\n                </div>\n                <div class=\"ct__line item features-without-image\">\n                    <div class=\"item-wrapper ct__line-in\">\n                        <span class=\"ct__key mbr-fonts-style\" mbr-text mbr-theme-style=\"display-4\" data-app-selector=\".ct__key\">Address</span>\n                        <p class=\"ct__value mbr-fonts-style\" mbr-theme-style=\"display-5\" data-app-selector=\".ct__value\">Bayfield, Saint Philip,&nbsp;Barbados, W.I.</p>\n                    </div>\n                </div>\n                <div class=\"ct__line item features-without-image\">\n                    <div class=\"item-wrapper ct__line-in\">\n                        <span class=\"ct__key mbr-fonts-style\" mbr-text mbr-theme-style=\"display-4\" data-app-selector=\".ct__key\">Hours</span>\n                        <p class=\"ct__value mbr-fonts-style\" mbr-theme-style=\"display-5\" data-app-selector=\".ct__value\">Monday to Friday,&nbsp;9:00 am to 6:00 pm&nbsp;<br>(Atlantic Standard Time)</p>\n                    </div>\n                </div>\n        </div>\n    </div>\n</section>",
+          "_cid": "vFpQu0P5jo",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {},
+          "_anchor": "contacts04-d"
+        }
+      ]
+    },
+    "affiliates.html": {
+      "settings": {
+        "title": "Affiliates",
+        "order": "3",
+        "meta_descr": "Affiliates"
+      },
+      "components": [
+        {
+          "alias": false,
+          "_styles": {
+            "position": "relative",
+            "z-index": "1000",
+            "width": "100%",
+            ":where(:is(.navbar-nav))": {
+              "margin": "0",
+              "padding": "0"
+            },
+            ":where(:is(.navbar-logo__img)), :where(:is(.navbar-toggler__icon))": {
+              "display": "block",
+              "max-width": "100%"
+            },
+            ":where(:is(.navbar-toggler))": {
+              "font": "inherit",
+              "color": "inherit",
+              "cursor": "pointer"
+            },
+            "@media (max-width: 991.98px)": {
+              ".navbar .navbar-collapse.show": {
+                "justify-content": "flex-start"
+              },
+              ".navbar .navbar-collapse.show > *": {
+                "flex-shrink": "0"
+              }
+            },
+            ".navbar": {
+              "position": "absolute",
+              "top": "0",
+              "left": "0",
+              "right": "0",
+              "min-height": "64px",
+              "padding": "0 !important",
+              "border": "0 !important",
+              "& when (@showLine)": {
+                "border-bottom": "1px solid @lineColor !important"
+              },
+              "border-radius": "0",
+              "background": "transparent !important",
+              "isolation": "isolate",
+              "&::before": {
+                "content": "\"\"",
+                "position": "absolute",
+                "inset": "0",
+                "z-index": "-1",
+                "background": "fade(@barColor, @barOpacity * 100%)",
+                "pointer-events": "none",
+                "& when (@barOpacity < 1)": {
+                  "-webkit-backdrop-filter": "blur(12px)",
+                  "backdrop-filter": "blur(12px)"
+                }
+              },
+              "box-shadow": "none !important",
+              "color": "#0c0c0c",
+              "transition": "transform 0.45s cubic-bezier(0.7, 0, 0.2, 1)",
+              "&.navbar-fixed-top": {
+                "position": "fixed"
+              },
+              "&[data-hidden]": {
+                "transform": "translateY(-101%)"
+              }
+            },
+            "body.rounded-canvas &, body.scaled &": {
+              ".navbar.navbar-fixed-top": {
+                "position": "absolute"
+              }
+            },
+            ".navbar .navbar__wrap": {
+              "max-width": "none",
+              "padding-left": "16px",
+              "padding-right": "16px",
+              "@media (min-width: 768px)": {
+                "padding-left": "32px",
+                "padding-right": "32px"
+              }
+            },
+            "@media (min-width: 768px)": {
+              ".navbar .navbar__wrap.container": {
+                "padding-left": "~\"calc(32px + (100% - 64px - 11 * clamp(12px, 1.6vw, 24px)) / 12 + clamp(12px, 1.6vw, 24px))\"",
+                "padding-right": "~\"calc(32px + (100% - 64px - 11 * clamp(12px, 1.6vw, 24px)) / 12 + clamp(12px, 1.6vw, 24px))\""
+              }
+            },
+            ".navbar__wrap": {
+              "position": "relative",
+              "display": "flex",
+              "flex-wrap": "nowrap",
+              "align-items": "center",
+              "justify-content": "space-between",
+              "gap": "16px",
+              "min-height": "64px"
+            },
+            ".navbar .navbar-brand": {
+              "display": "inline-flex",
+              "flex-shrink": "1",
+              "align-items": "center",
+              "gap": "12px",
+              "margin": "0 auto 0 0",
+              "padding": "0"
+            },
+            ".navbar .navbar-logo": {
+              "display": "inline-flex",
+              "align-self": "center",
+              "flex-shrink": "0"
+            },
+            ".navbar .navbar-logo__link": {
+              "display": "inline-flex"
+            },
+            ".navbar .navbar-logo__img": {
+              "display": "block",
+              "width": "auto"
+            },
+            ".navbar .navbar-caption": {
+              "color": "#0c0c0c",
+              "white-space": "normal",
+              "text-decoration": "none"
+            },
+            ".navbar-nav": {
+              "align-items": "center",
+              "gap": "6px",
+              "margin": "0 0 0 auto",
+              "padding": "0"
+            },
+            ".nav-item": {
+              "padding": "0 !important"
+            },
+            ".nav-link": {
+              "position": "relative",
+              "display": "inline-flex",
+              "align-items": "center",
+              "min-height": "44px",
+              "margin": "0 !important",
+              "padding": "0 12px !important",
+              "color": "#0c0c0c",
+              "white-space": "normal",
+              "&::before": {
+                "content": "\"\"",
+                "position": "absolute",
+                "left": "12px",
+                "right": "12px",
+                "bottom": "10px",
+                "height": "1px",
+                "background": "currentColor",
+                "transform": "scaleX(0)",
+                "transform-origin": "0 50%",
+                "transition": "transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1)",
+                "pointer-events": "none"
+              }
+            },
+            "@media (hover: hover)": {
+              ".navbar-nav > .nav-item > .nav-link:hover::before": {
+                "transform": "scaleX(1)"
+              },
+              ".navbar-nav .dropdown-item:hover": {
+                "color": "#0c0c0c",
+                "background-color": "fade(contrast(@submenuColor, #0c0c0c, #ffffff), 8%)"
+              }
+            },
+            ".dropdown-menu": {
+              "--bs-dropdown-color": "inherit",
+              "--bs-dropdown-bg": "transparent",
+              "--bs-dropdown-border-width": "0",
+              "--bs-dropdown-link-color": "inherit",
+              "--bs-dropdown-link-hover-color": "inherit",
+              "--bs-dropdown-link-hover-bg": "transparent",
+              "--bs-dropdown-link-active-color": "inherit",
+              "--bs-dropdown-link-active-bg": "transparent",
+              "min-width": "0",
+              "margin": "0",
+              "color": "#0c0c0c",
+              "text-align": "left"
+            },
+            ".navbar .dropdown > .dropdown-menu.show": {
+              "display": "flex"
+            },
+            "@media (min-width: 992px)": {
+              ".navbar .dropdown.open > .dropdown-menu": {
+                "display": "flex"
+              },
+              ".navbar .dropdown.open > .dropdown-toggle::after": {
+                "transform": "rotate(-90deg)"
+              },
+              ".navbar .navbar-collapse": {
+                "flex-grow": "1",
+                "align-items": "center",
+                "justify-content": "flex-end",
+                "gap": "18px"
+              },
+              ".navbar-nav .dropdown": {
+                "position": "relative"
+              },
+              ".navbar .dropdown > .dropdown-menu": {
+                "position": "absolute",
+                "top": "~\"calc(100% + 10px)\"",
+                "left": "0",
+                "right": "auto",
+                "padding": "6px 0",
+                "border": "0",
+                "border-radius": "0",
+                "background": "fade(@submenuColor, @submenuOpacity * 100%)",
+                "box-shadow": "none",
+                "& when (@submenuOpacity < 1)": {
+                  "-webkit-backdrop-filter": "blur(12px)",
+                  "backdrop-filter": "blur(12px)"
+                },
+                "&::before": {
+                  "content": "\"\"",
+                  "position": "absolute",
+                  "left": "0",
+                  "right": "0",
+                  "bottom": "100%",
+                  "height": "12px"
+                },
+                "width": "max-content",
+                "max-width": "~\"min(22rem, calc(100vw - 32px))\""
+              },
+              ".navbar .dropdown-menu > *": {
+                "position": "relative"
+              },
+              ".navbar .dropdown-menu > * + *::before": {
+                "content": "\"\"",
+                "position": "absolute",
+                "top": "0",
+                "left": "16px",
+                "right": "16px",
+                "border-top": "1px solid @lineColor",
+                "pointer-events": "none"
+              },
+              ".navbar-nav > .nav-item:last-child > .dropdown-menu": {
+                "left": "auto",
+                "right": "0"
+              },
+              ".navbar .dropdown-menu .dropdown > .dropdown-menu": {
+                "top": "-7px",
+                "left": "~\"calc(100% + 8px)\"",
+                "right": "auto",
+                "&::before": {
+                  "top": "0",
+                  "bottom": "0",
+                  "left": "auto",
+                  "right": "100%",
+                  "width": "12px",
+                  "height": "auto"
+                }
+              },
+              ".navbar-nav .dropdown-item": {
+                "min-height": "42px",
+                "padding": "0 16px !important"
+              },
+              ".navbar .dropdown-menu .dropdown > .dropdown-toggle::after": {
+                "margin": "0 -4px 0 auto",
+                "transform": "none"
+              },
+              ".navbar .dropdown-menu .dropdown.open > .dropdown-toggle::after, .navbar .dropdown-menu .dropdown > .dropdown-toggle.show::after": {
+                "transform": "rotate(180deg)"
+              },
+              ".navbar .navbar-nav": {
+                "flex-wrap": "wrap"
+              }
+            },
+            ".navbar-nav .dropdown-menu": {
+              "flex-direction": "column",
+              "gap": "0"
+            },
+            ".navbar-nav .dropdown-item": {
+              "position": "relative",
+              "display": "flex",
+              "align-items": "center",
+              "gap": "8px",
+              "width": "100%",
+              "margin": "0",
+              "border-radius": "0",
+              "color": "#0c0c0c",
+              "white-space": "normal",
+              "text-decoration": "none",
+              "transition": "background-color 0.3s",
+              "&:focus-visible": {
+                "outline-offset": "-2px"
+              }
+            },
+            ".navbar .dropdown-toggle::after": {
+              "content": "\"\"",
+              "flex": "none",
+              "position": "static",
+              "width": "10px",
+              "height": "10px",
+              "margin": "0 0 0 6px",
+              "border": "0",
+              "vertical-align": "middle",
+              "background": "currentColor",
+              "mask": "~\"url('data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27 fill=%27none%27 stroke=%27%23000%27 stroke-width=%271.6%27%3E%3Cpath d=%27M5 2.5 10.5 8 5 13.5%27/%3E%3C/svg%3E') center / contain no-repeat\"",
+              "transform": "rotate(90deg)",
+              "transition": "transform 0.35s cubic-bezier(0.7, 0, 0.2, 1)"
+            },
+            ".navbar .dropdown-toggle.show::after": {
+              "transform": "rotate(-90deg)"
+            },
+            ".navbar-buttons": {
+              "flex-shrink": "0",
+              "margin": "-0.6rem"
+            },
+            ".navbar-toggler": {
+              "display": "none",
+              "position": "relative",
+              "place-items": "center",
+              "flex": "none",
+              "align-self": "center",
+              "width": "44px",
+              "height": "44px",
+              "margin": "0",
+              "padding": "0",
+              "border": "1px solid @togglerColor",
+              "border-radius": "0",
+              "background": "transparent",
+              "color": "@togglerColor",
+              "box-shadow": "none !important",
+              ".navbar-toggler__icon": {
+                "width": "20px",
+                "height": "20px",
+                "fill": "none",
+                "stroke": "currentColor",
+                "stroke-width": "1.5"
+              }
+            },
+            ".navbar-toggler__close": {
+              "display": "none"
+            },
+            ".navbar.opened .navbar-toggler__open": {
+              "display": "none"
+            },
+            ".navbar.opened .navbar-toggler__close": {
+              "display": "block"
+            },
+            "@media (max-width: 991px)": {
+              ".navbar__wrap": {
+                "gap": "10px",
+                "min-height": "56px"
+              },
+              ".navbar": {
+                "min-height": "56px"
+              },
+              ".navbar .navbar-brand": {
+                "flex-shrink": "1",
+                "min-width": "0",
+                "margin-right": "auto"
+              },
+              ".nav-link::before": {
+                "display": "none"
+              },
+              ".navbar .navbar-buttons": {
+                "margin": "20px 0 28px",
+                "padding": "0 16px"
+              },
+              ".navbar-toggler": {
+                "display": "inline-grid"
+              },
+              ".navbar .navbar-collapse": {
+                "position": "absolute",
+                "top": "100%",
+                "left": "0",
+                "right": "0",
+                "max-height": "~\"calc(var(--l-screen) - 70px)\"",
+                "overflow-y": "auto",
+                "border-top": "1px solid @lineColor",
+                "border-bottom": "1px solid @lineColor",
+                "background": "fade(@menuColor, @menuOpacity * 100%)",
+                "color": "#0c0c0c",
+                "transition": "none",
+                "& when (@menuOpacity < 1)": {
+                  "-webkit-backdrop-filter": "blur(12px)",
+                  "backdrop-filter": "blur(12px)"
+                },
+                "overscroll-behavior": "contain"
+              },
+              "html:not(.is-builder):has(& .navbar-collapse.show), html:not(.is-builder):has(& .navbar-collapse.show) body": {
+                "overflow": "hidden"
+              },
+              ".navbar-nav": {
+                "align-items": "stretch",
+                "gap": "0",
+                "margin": "8px 16px 0"
+              },
+              ".navbar-nav .nav-link": {
+                "display": "flex",
+                "justify-content": "flex-start",
+                "min-height": "56px",
+                "padding": "0 4px !important",
+                "border-bottom": "1px solid @lineColor",
+                "color": "#0c0c0c"
+              },
+              ".navbar .dropdown > .dropdown-menu": {
+                "display": "none",
+                "position": "static",
+                "gap": "6px",
+                "margin": "6px 0 10px 12px",
+                "padding": "0",
+                "border": "0",
+                "border-radius": "0",
+                "background": "transparent",
+                "box-shadow": "none",
+                "transform": "none"
+              },
+              ".navbar .dropdown > .dropdown-menu.show, html.is-builder & .navbar .dropdown.open > .dropdown-menu": {
+                "display": "flex"
+              },
+              "html.is-builder & .navbar .dropdown.open > .dropdown-toggle::after": {
+                "transform": "rotate(-90deg)"
+              },
+              ".navbar-nav .dropdown-item": {
+                "min-height": "46px",
+                "padding": "0 16px !important",
+                "border": "1px solid @lineColor",
+                "background-color": "fade(@submenuColor, @submenuOpacity * 100%)",
+                "color": "#0c0c0c",
+                "white-space": "normal"
+              },
+              ".navbar-nav .nav-link.dropdown-toggle::after, .navbar-nav .dropdown-item.dropdown-toggle::after": {
+                "width": "12px",
+                "height": "12px",
+                "margin-left": "10px"
+              }
+            },
+            ".navbar .navbar-brand, .navbar .navbar-caption-wrap, .navbar .navbar-collapse, .navbar .navbar-nav, .navbar .nav-item": {
+              "min-width": "0"
+            },
+            ".navbar .navbar-caption, .navbar .nav-link, .navbar .dropdown-item": {
+              "white-space": "normal",
+              "overflow-wrap": "anywhere",
+              "max-width": "100%",
+              "min-width": "0"
+            }
+          },
+          "_name": "menu01",
+          "_sourceTheme": "originm5",
+          "_customHTML": "<section data-lc-v1=\"\" data-lc-section=\"menu01\" data-bs-version=\"5.1\" class=\"menu01 menu\" group=\"Menu\" plugins=\"DropDown,livecss-v1\" data-lc-menu=\"autohide\" always-top global once=\"menu\" not-draggable position-absolute>\n    <mbr-parameters>\n        <header>Bar</header>\n        <input type=\"checkbox\" title=\"Sticky\" name=\"sticky\" checked>\n        <input type=\"checkbox\" title=\"Full Width\" name=\"fullWidth\">\n        <input type=\"checkbox\" title=\"Hide on Scroll Down\" name=\"autoHide\" condition=\"sticky\">\n        <input type=\"color\" title=\"Color\" name=\"barColor\" value=\"#00b6bc\">\n        <input type=\"range\" title=\"Opacity\" name=\"barOpacity\" min=\"0\" max=\"1\" step=\"0.05\" value=\"1\">\n        <input type=\"checkbox\" title=\"Bottom Line\" name=\"showLine\">\n        <input type=\"color\" title=\"Line Color\" name=\"lineColor\" value=\"#fef4e5\">\n        <header>Brand</header>\n        <input type=\"checkbox\" title=\"Logo\" name=\"showLogo\" checked>\n        <input type=\"range\" title=\"Logo Size\" inline name=\"logoSize\" min=\"1\" max=\"6\" step=\"0.1\" value=\"2.8\" condition=\"showLogo\">\n        <input type=\"checkbox\" title=\"Name\" name=\"showBrand\" checked>\n        <header>Menu Items</header>\n        <input type=\"checkbox\" title=\"Menu Items\" name=\"showItems\" checked>\n        <input type=\"color\" title=\"Submenu Color\" name=\"submenuColor\" value=\"#ffffff\" condition=\"showItems\">\n        <input type=\"range\" title=\"Submenu Opacity\" name=\"submenuOpacity\" min=\"0\" max=\"1\" step=\"0.05\" value=\"1\" condition=\"showItems\">\n        <header>Button</header>\n        <input type=\"checkbox\" title=\"Button\" name=\"showButtons\" checked>\n        <header>Toggler</header>\n        <input type=\"color\" title=\"Color\" name=\"togglerColor\" value=\"#0c0c0c\">\n        <input type=\"color\" title=\"Mobile Menu Fill\" name=\"menuColor\" value=\"#fef4e5\">\n        <input type=\"range\" title=\"Mobile Menu Opacity\" name=\"menuOpacity\" min=\"0\" max=\"1\" step=\"0.05\" value=\"1\">\n    </mbr-parameters>\n    <nav class=\"navbar navbar-dropdown navbar-expand-lg\" mbr-class=\"{'navbar-fixed-top': sticky, 'is-autohide': sticky && autoHide}\">\n        <div class=\"navbar__wrap\" mbr-class=\"{'container': !fullWidth, 'container-fluid': fullWidth}\">\n            <div class=\"navbar-brand\">\n                <span mbr-if=\"showLogo\" class=\"navbar-logo\">\n                    \n                        <img class=\"navbar-logo__img\" src=\"@PROJECT_PATH@/assets/images/cinap-89x89.png\" alt=\"CINAP\" mbr-style=\"{'height': logoSize + 'rem'}\">\n                    \n                </span>\n                <span mbr-if=\"showBrand\" mbr-buttons mbr-theme-style=\"display-7\" class=\"navbar-caption-wrap\" data-toolbar=\"-mbrBtnMove,-mbrBtnAdd,-mbrBtnRemove,-iconFont\"><a class=\"navbar-caption text-primary\" href=\"index.html\" data-app-selector=\".navbar-caption\" data-app-placeholder=\"Type Text\">CINAP</a></span>\n            </div>\n            <div class=\"collapse navbar-collapse\" id=\"navbarSupportedContent\" mbr-if=\"showItems || showButtons\">\n                <ul mbr-menu class=\"navbar-nav nav-dropdown\" mbr-theme-style=\"display-4\" mbr-if=\"showItems\"><li class=\"nav-item\">\n                        <a class=\"nav-link link text-primary\" href=\"about.html\" data-app-selector=\".nav-link,.dropdown-item\" data-app-placeholder=\"Type Text\">About</a>\n                    </li>\n                    <li class=\"nav-item\">\n                        <a class=\"nav-link link text-primary\" href=\"leadership.html\" data-app-selector=\".nav-link,.dropdown-item\" data-app-placeholder=\"Type Text\">Leadership</a>\n                    </li>\n                    <li class=\"nav-item\">\n                        <a class=\"nav-link link text-primary\" href=\"affiliates.html\" data-app-selector=\".nav-link,.dropdown-item\" data-app-placeholder=\"Type Text\">Affiliates</a>\n                    </li>\n                    <li class=\"nav-item\">\n                        <a class=\"nav-link link text-primary\" href=\"contact.html\" data-app-selector=\".nav-link,.dropdown-item\" data-app-placeholder=\"Type Text\">Contact</a>\n                    </li></ul>\n                <div mbr-if=\"showButtons\" mbr-buttons mbr-theme-style=\"display-4\" class=\"navbar-buttons mbr-section-btn\"><a class=\"btn btn-primary-outline\" href=\"https://www.youtube.com/@CINAP246\" data-app-placeholder=\"Type Text\" target=\"_blank\">Watch Live!</a></div>\n            </div>\n            <button class=\"navbar-toggler\" type=\"button\" data-toggle=\"collapse\" data-bs-toggle=\"collapse\" data-target=\"#navbarSupportedContent\" data-bs-target=\"#navbarSupportedContent\" aria-controls=\"navbarSupportedContent\" aria-expanded=\"false\" aria-label=\"Toggle navigation\" mbr-if=\"showItems || showButtons\">\n                <svg class=\"navbar-toggler__icon navbar-toggler__open\" viewBox=\"0 0 20 20\" aria-hidden=\"true\"><path d=\"M2 6h16M2 14h16\"></path></svg>\n                <svg class=\"navbar-toggler__icon navbar-toggler__close\" viewBox=\"0 0 20 20\" aria-hidden=\"true\"><path d=\"M4 4l12 12M16 4L4 16\"></path></svg>\n            </button>\n        </div>\n    </nav>\n</section>",
+          "_cid": "vFph0qalNE",
+          "_anchor": "menu01-a",
+          "_protectedParams": [],
+          "_global": true,
+          "_once": "menu",
+          "_params": {}
+        },
+        {
+          "alias": false,
+          "_styles": {
+            "--space-3": "~\"clamp(12px, 1.6vw, 24px)\"",
+            "position": "relative",
+            "background-size": "cover",
+            "background-position": "center",
+            "& > :where(.crew)": {
+              "position": "relative"
+            },
+            ":where(:is(.crew__title)), :where(:is(.crew__lead)), :where(:is(.crew__row))": {
+              "margin": "0",
+              "padding": "0"
+            },
+            ":where(:is(.person__img))": {
+              "display": "block",
+              "max-width": "100%"
+            },
+            "& when (@bg-type = 'color')": {
+              "background-color": "@bg-value"
+            },
+            "& when (@bg-type = 'image')": {
+              "background-image": "url(@bg-value)"
+            },
+            ".mbr-overlay": {
+              "position": "absolute",
+              "inset": "0",
+              "z-index": "0",
+              "pointer-events": "none"
+            },
+            ".mbr-fallback-image.disabled": {
+              "display": "none"
+            },
+            ".mbr-fallback-image": {
+              "position": "absolute",
+              "inset": "0",
+              "background-size": "cover",
+              "background-position": "center",
+              "& when (@bg-type = 'video')": {
+                "background-image": "url(@fallBackImage)"
+              }
+            },
+            "padding-top": "~\"calc(@{paddingTop} * clamp(0.6rem, 1.2vw, 1rem))\"",
+            "padding-bottom": "~\"calc(@{paddingBottom} * clamp(0.6rem, 1.2vw, 1rem))\"",
+            ".crew__head": {
+              "display": "grid",
+              "grid-template-columns": "repeat(12, minmax(0, 1fr))",
+              "column-gap": "var(--space-3)",
+              "row-gap": "24px",
+              "align-items": "end"
+            },
+            ".crew__title": {
+              "grid-column": "~\"1 / 8\"",
+              "margin": "0",
+              "color": "#0c0c0c"
+            },
+            ".crew__intro": {
+              "grid-column": "~\"1 / 7\""
+            },
+            ".crew__lead": {
+              "margin": "0",
+              "color": "#0c0c0c"
+            },
+            ".crew__row": {
+              "display": "flex",
+              "flex-wrap": "wrap",
+              "justify-content": "center",
+              "align-items": "flex-start",
+              "gap": "40px var(--space-3)",
+              "margin": "64px 0 0",
+              "padding": "0",
+              "list-style": "none"
+            },
+            ".person": {
+              "flex": "0 1 ~\"calc((100% - 4 * var(--space-3)) / 5)\""
+            },
+            ".crew__row:has( > .person:last-child:nth-child(4)) > .person": {
+              "flex-basis": "~\"calc((100% - 3 * var(--space-3)) / 4)\""
+            },
+            ".crew__row:has( > .person:last-child:nth-child(-n + 3)) > .person": {
+              "flex-basis": "~\"calc((100% - 2 * var(--space-3)) / 3)\""
+            },
+            ".crew__row:has( > .person:last-child:nth-child(-n + 2))": {
+              "justify-content": "flex-start"
+            },
+            ".person__card": {
+              "position": "relative"
+            },
+            ".person__photo": {
+              "overflow": "hidden",
+              "clip-path": "inset(0% 0% 0% 0% round 0px)"
+            },
+            ".person__img": {
+              "width": "100%",
+              "height": "auto"
+            },
+            ".person__caption": {
+              "display": "grid",
+              "gap": "4px",
+              "margin-top": "12px"
+            },
+            ".person__name": {
+              "color": "#0c0c0c"
+            },
+            ".person__role": {
+              "color": "#6b6b6b"
+            },
+            "@media (max-width: 800px)": {
+              ".crew__title, .crew__intro": {
+                "grid-column": "~\"1 / -1\""
+              },
+              ".crew__row": {
+                "gap": "28px 12px",
+                "margin-top": "40px"
+              },
+              ".crew__row > .person, .crew__row:has( > .person:last-child:nth-child(n)) > .person, .crew__row:has( > .person:last-child:nth-child(-n + 3)) > .person": {
+                "flex-basis": "~\"calc((100% - 12px) / 2)\""
+              }
+            },
+            "@supports (animation-timeline: view())": {
+              "@media (prefers-reduced-motion: no-preference)": {
+                ":where(:has(> [data-lc-motion~=\"frame\"]))": {
+                  "animation": "lc-m-seen linear, lc-m-live linear",
+                  "animation-timeline": "view(), view()",
+                  "animation-range": "cover ~\"calc(var(--l-screen) * .12)\" cover ~\"calc(100% - 1px)\", cover 0% cover ~\"calc(100% - 1px)\""
+                },
+                ":where(:has(> [data-lc-motion~=\"rise\"]))": {
+                  "animation": "lc-m-seen linear, lc-m-live linear",
+                  "animation-timeline": "view(), view()",
+                  "animation-range": "cover ~\"calc(var(--l-screen) * .08)\" cover ~\"calc(100% - 1px)\", cover 0% cover ~\"calc(100% - 1px)\""
+                },
+                ":where([data-lc-motion~=\"rise\"])": {
+                  "animation": "var(--lc-seen-on, rul-motion-rise-translate 0.9s cubic-bezier(0.25, 1, 0.5, 1) backwards, rul-motion-rise-opacity 0.9s cubic-bezier(0.25, 1, 0.5, 1) backwards) var(--lc-seen-off, var(--lc-live-on, rul-motion-rise-translate 0.9s cubic-bezier(0.25, 1, 0.5, 1) backwards paused, rul-motion-rise-opacity 0.9s cubic-bezier(0.25, 1, 0.5, 1) backwards paused) var(--lc-live-off, none))",
+                  "transform": "none"
+                },
+                ":where([data-lc-motion~=\"frame\"])": {
+                  "animation": "var(--lc-seen-on, rul-motion-frame-clippath 1.2s cubic-bezier(0.16, 1, 0.3, 1) backwards) var(--lc-seen-off, var(--lc-live-on, rul-motion-frame-clippath 1.2s cubic-bezier(0.16, 1, 0.3, 1) backwards paused) var(--lc-live-off, none))"
+                }
+              }
+            },
+            "@keyframes rul-motion-rise-translate": {
+              "0%": {
+                "translate": "0px 36px"
+              },
+              "100%": {
+                "translate": "0px 0px"
+              }
+            },
+            "@keyframes rul-motion-rise-opacity": {
+              "0%": {
+                "opacity": "0"
+              },
+              "100%": {
+                "opacity": "1"
+              }
+            },
+            "@keyframes rul-motion-frame-clippath": {
+              "0%": {
+                "clip-path": "inset(14% 18% round 44px)"
+              },
+              "100%": {
+                "clip-path": "inset(0%)"
+              }
+            },
+            "@keyframes rul-motion-frame-img-scale": {
+              "0%": {
+                "scale": "1.22"
+              },
+              "100%": {
+                "scale": "1"
+              }
+            }
+          },
+          "_name": "people01",
+          "_sourceTheme": "originm5",
+          "_customHTML": "<section plugins=\"livecss-v1\" data-lc-v1=\"\" data-lc-section=\"people01\" data-bs-version=\"5.1\" data-bg-video=\"{{bg.type === 'video' && bg.value.url}}\" class=\"people01\" group=\"People\" mbr-class=\"{'mbr-parallax-background': bg.parallax}\">\n    <mbr-parameters>\n        <header>Size</header>\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" step=\"1\" value=\"8\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" step=\"1\" value=\"8\">\n        <input type=\"checkbox\" title=\"Full Width\" name=\"fullWidth\">\n        <header>Show/Hide</header>\n        <input type=\"checkbox\" title=\"Title\" name=\"showTitle\" checked>\n        <input type=\"checkbox\" title=\"Text\" name=\"showText\" checked>\n        <header>Cards</header>\n        <input type=\"checkbox\" title=\"Names\" name=\"showNames\" checked>\n        <input type=\"checkbox\" title=\"Roles\" name=\"showRoles\" checked>\n        <header>Background</header>\n        <fieldset type=\"background\" name=\"bg\" parallax>\n            <input type=\"image\" title=\"Image\" value=\"../_images/placeholder.jpg\" parallax>\n            <input type=\"color\" title=\"Color\" value=\"#acd6fe\" selected>\n            <input type=\"video\" title=\"Video\" value=\"https://vimeo.com/428046504\">\n        </fieldset>\n        <input type=\"image\" title=\"Fallback Image\" name=\"fallBackImage\" value=\"../_images/placeholder.jpg\" condition=\"bg.type === 'video'\">\n        <input type=\"checkbox\" title=\"Overlay\" name=\"overlay\" condition=\"bg.type !== 'color'\">\n        <input type=\"color\" title=\"Overlay Color\" name=\"overlayColor\" value=\"#0c0c0c\" condition=\"overlay && bg.type !== 'color'\">\n        <input type=\"range\" title=\"Overlay Opacity\" name=\"overlayOpacity\" min=\"0\" max=\"1\" step=\"0.1\" value=\"0.5\" condition=\"overlay && bg.type !== 'color'\">\n    </mbr-parameters>\n    <div class=\"mbr-fallback-image disabled\" mbr-if=\"bg.type === 'video'\"></div>\n    <div class=\"mbr-overlay\" mbr-if=\"overlay && bg.type !== 'color'\" mbr-style=\"{'opacity': overlayOpacity, 'background-color': overlayColor}\"></div>\n    <div class=\"crew\" mbr-class=\"{'container': !fullWidth, 'container-fluid': fullWidth}\">\n        <div class=\"crew__head\" mbr-if=\"showTitle || showText\">\n            <h2 class=\"crew__title mbr-fonts-style\" mbr-theme-style=\"display-2\" data-app-selector=\".crew__title\" data-lc-motion=\"rise\" mbr-if=\"showTitle\">Affiliates</h2>\n            <div class=\"crew__intro\" mbr-if=\"showText\">\n                <p class=\"crew__lead mbr-fonts-style\" mbr-theme-style=\"display-5\" data-app-selector=\".crew__lead\" mbr-if=\"showText\">Ministries currently affiliated with CINAP</p>\n            </div>\n        </div>\n        <ul class=\"crew__row\" data-lc-items=\":scope > .person\">\n            <li class=\"person item features-without-image\"><div class=\"item-wrapper person__card\">\n                <div class=\"person__photo item-img\" data-lc-motion=\"frame\"><img class=\"person__img\" src=\"@PROJECT_PATH@/assets/images/kpim-logo-500x500.png\" alt=\"A woman in a denim jacket on a beach at sunset\"></div>\n                <div class=\"person__caption\" mbr-if=\"showNames || showRoles\">\n                    <span class=\"person__name mbr-fonts-style\" mbr-text mbr-theme-style=\"display-5\" data-app-selector=\".person__name\" mbr-if=\"showNames\">Kings And Priests<br>International Ministries&nbsp;</span>\n                    <span class=\"person__role mbr-fonts-style\" mbr-text mbr-theme-style=\"display-4\" data-app-selector=\".person__role\" mbr-if=\"showRoles\">BARBADOS</span>\n                </div>\n            </div></li><li class=\"person item features-without-image\"><div class=\"item-wrapper person__card\">\n                <div class=\"person__photo item-img\" data-lc-motion=\"frame\"><img class=\"person__img\" src=\"@PROJECT_PATH@/assets/images/tear-academy-645x645.png\" alt=\"A woman in a denim jacket on a beach at sunset\" data-slide-to=\"1\" data-bs-slide-to=\"2\"></div>\n                <div class=\"person__caption\" mbr-if=\"showNames || showRoles\">\n                    <span class=\"person__name mbr-fonts-style\" mbr-text mbr-theme-style=\"display-5\" data-app-selector=\".person__name\" mbr-if=\"showNames\">TEAR Academy</span>\n                    <span class=\"person__role mbr-fonts-style\" mbr-text mbr-theme-style=\"display-4\" data-app-selector=\".person__role\" mbr-if=\"showRoles\">BARBADOS</span>\n                </div>\n            </div></li>\n            \n            \n            \n            \n        </ul>\n    </div>\n</section>",
+          "_cid": "vFpOnTfM6R",
+          "_anchor": "people01-b",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {}
+        }
+      ]
+    },
+    "about.html": {
+      "settings": {
+        "title": "About",
+        "order": "1",
+        "meta_descr": "About us"
+      },
+      "components": [
+        {
+          "alias": false,
+          "_styles": {
+            "position": "relative",
+            "z-index": "1000",
+            "width": "100%",
+            ":where(:is(.navbar-nav))": {
+              "margin": "0",
+              "padding": "0"
+            },
+            ":where(:is(.navbar-logo__img)), :where(:is(.navbar-toggler__icon))": {
+              "display": "block",
+              "max-width": "100%"
+            },
+            ":where(:is(.navbar-toggler))": {
+              "font": "inherit",
+              "color": "inherit",
+              "cursor": "pointer"
+            },
+            "@media (max-width: 991.98px)": {
+              ".navbar .navbar-collapse.show": {
+                "justify-content": "flex-start"
+              },
+              ".navbar .navbar-collapse.show > *": {
+                "flex-shrink": "0"
+              }
+            },
+            ".navbar": {
+              "position": "absolute",
+              "top": "0",
+              "left": "0",
+              "right": "0",
+              "min-height": "64px",
+              "padding": "0 !important",
+              "border": "0 !important",
+              "& when (@showLine)": {
+                "border-bottom": "1px solid @lineColor !important"
+              },
+              "border-radius": "0",
+              "background": "transparent !important",
+              "isolation": "isolate",
+              "&::before": {
+                "content": "\"\"",
+                "position": "absolute",
+                "inset": "0",
+                "z-index": "-1",
+                "background": "fade(@barColor, @barOpacity * 100%)",
+                "pointer-events": "none",
+                "& when (@barOpacity < 1)": {
+                  "-webkit-backdrop-filter": "blur(12px)",
+                  "backdrop-filter": "blur(12px)"
+                }
+              },
+              "box-shadow": "none !important",
+              "color": "#0c0c0c",
+              "transition": "transform 0.45s cubic-bezier(0.7, 0, 0.2, 1)",
+              "&.navbar-fixed-top": {
+                "position": "fixed"
+              },
+              "&[data-hidden]": {
+                "transform": "translateY(-101%)"
+              }
+            },
+            "body.rounded-canvas &, body.scaled &": {
+              ".navbar.navbar-fixed-top": {
+                "position": "absolute"
+              }
+            },
+            ".navbar .navbar__wrap": {
+              "max-width": "none",
+              "padding-left": "16px",
+              "padding-right": "16px",
+              "@media (min-width: 768px)": {
+                "padding-left": "32px",
+                "padding-right": "32px"
+              }
+            },
+            "@media (min-width: 768px)": {
+              ".navbar .navbar__wrap.container": {
+                "padding-left": "~\"calc(32px + (100% - 64px - 11 * clamp(12px, 1.6vw, 24px)) / 12 + clamp(12px, 1.6vw, 24px))\"",
+                "padding-right": "~\"calc(32px + (100% - 64px - 11 * clamp(12px, 1.6vw, 24px)) / 12 + clamp(12px, 1.6vw, 24px))\""
+              }
+            },
+            ".navbar__wrap": {
+              "position": "relative",
+              "display": "flex",
+              "flex-wrap": "nowrap",
+              "align-items": "center",
+              "justify-content": "space-between",
+              "gap": "16px",
+              "min-height": "64px"
+            },
+            ".navbar .navbar-brand": {
+              "display": "inline-flex",
+              "flex-shrink": "1",
+              "align-items": "center",
+              "gap": "12px",
+              "margin": "0 auto 0 0",
+              "padding": "0"
+            },
+            ".navbar .navbar-logo": {
+              "display": "inline-flex",
+              "align-self": "center",
+              "flex-shrink": "0"
+            },
+            ".navbar .navbar-logo__link": {
+              "display": "inline-flex"
+            },
+            ".navbar .navbar-logo__img": {
+              "display": "block",
+              "width": "auto"
+            },
+            ".navbar .navbar-caption": {
+              "color": "#0c0c0c",
+              "white-space": "normal",
+              "text-decoration": "none"
+            },
+            ".navbar-nav": {
+              "align-items": "center",
+              "gap": "6px",
+              "margin": "0 0 0 auto",
+              "padding": "0"
+            },
+            ".nav-item": {
+              "padding": "0 !important"
+            },
+            ".nav-link": {
+              "position": "relative",
+              "display": "inline-flex",
+              "align-items": "center",
+              "min-height": "44px",
+              "margin": "0 !important",
+              "padding": "0 12px !important",
+              "color": "#0c0c0c",
+              "white-space": "normal",
+              "&::before": {
+                "content": "\"\"",
+                "position": "absolute",
+                "left": "12px",
+                "right": "12px",
+                "bottom": "10px",
+                "height": "1px",
+                "background": "currentColor",
+                "transform": "scaleX(0)",
+                "transform-origin": "0 50%",
+                "transition": "transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1)",
+                "pointer-events": "none"
+              }
+            },
+            "@media (hover: hover)": {
+              ".navbar-nav > .nav-item > .nav-link:hover::before": {
+                "transform": "scaleX(1)"
+              },
+              ".navbar-nav .dropdown-item:hover": {
+                "color": "#0c0c0c",
+                "background-color": "fade(contrast(@submenuColor, #0c0c0c, #ffffff), 8%)"
+              }
+            },
+            ".dropdown-menu": {
+              "--bs-dropdown-color": "inherit",
+              "--bs-dropdown-bg": "transparent",
+              "--bs-dropdown-border-width": "0",
+              "--bs-dropdown-link-color": "inherit",
+              "--bs-dropdown-link-hover-color": "inherit",
+              "--bs-dropdown-link-hover-bg": "transparent",
+              "--bs-dropdown-link-active-color": "inherit",
+              "--bs-dropdown-link-active-bg": "transparent",
+              "min-width": "0",
+              "margin": "0",
+              "color": "#0c0c0c",
+              "text-align": "left"
+            },
+            ".navbar .dropdown > .dropdown-menu.show": {
+              "display": "flex"
+            },
+            "@media (min-width: 992px)": {
+              ".navbar .dropdown.open > .dropdown-menu": {
+                "display": "flex"
+              },
+              ".navbar .dropdown.open > .dropdown-toggle::after": {
+                "transform": "rotate(-90deg)"
+              },
+              ".navbar .navbar-collapse": {
+                "flex-grow": "1",
+                "align-items": "center",
+                "justify-content": "flex-end",
+                "gap": "18px"
+              },
+              ".navbar-nav .dropdown": {
+                "position": "relative"
+              },
+              ".navbar .dropdown > .dropdown-menu": {
+                "position": "absolute",
+                "top": "~\"calc(100% + 10px)\"",
+                "left": "0",
+                "right": "auto",
+                "padding": "6px 0",
+                "border": "0",
+                "border-radius": "0",
+                "background": "fade(@submenuColor, @submenuOpacity * 100%)",
+                "box-shadow": "none",
+                "& when (@submenuOpacity < 1)": {
+                  "-webkit-backdrop-filter": "blur(12px)",
+                  "backdrop-filter": "blur(12px)"
+                },
+                "&::before": {
+                  "content": "\"\"",
+                  "position": "absolute",
+                  "left": "0",
+                  "right": "0",
+                  "bottom": "100%",
+                  "height": "12px"
+                },
+                "width": "max-content",
+                "max-width": "~\"min(22rem, calc(100vw - 32px))\""
+              },
+              ".navbar .dropdown-menu > *": {
+                "position": "relative"
+              },
+              ".navbar .dropdown-menu > * + *::before": {
+                "content": "\"\"",
+                "position": "absolute",
+                "top": "0",
+                "left": "16px",
+                "right": "16px",
+                "border-top": "1px solid @lineColor",
+                "pointer-events": "none"
+              },
+              ".navbar-nav > .nav-item:last-child > .dropdown-menu": {
+                "left": "auto",
+                "right": "0"
+              },
+              ".navbar .dropdown-menu .dropdown > .dropdown-menu": {
+                "top": "-7px",
+                "left": "~\"calc(100% + 8px)\"",
+                "right": "auto",
+                "&::before": {
+                  "top": "0",
+                  "bottom": "0",
+                  "left": "auto",
+                  "right": "100%",
+                  "width": "12px",
+                  "height": "auto"
+                }
+              },
+              ".navbar-nav .dropdown-item": {
+                "min-height": "42px",
+                "padding": "0 16px !important"
+              },
+              ".navbar .dropdown-menu .dropdown > .dropdown-toggle::after": {
+                "margin": "0 -4px 0 auto",
+                "transform": "none"
+              },
+              ".navbar .dropdown-menu .dropdown.open > .dropdown-toggle::after, .navbar .dropdown-menu .dropdown > .dropdown-toggle.show::after": {
+                "transform": "rotate(180deg)"
+              },
+              ".navbar .navbar-nav": {
+                "flex-wrap": "wrap"
+              }
+            },
+            ".navbar-nav .dropdown-menu": {
+              "flex-direction": "column",
+              "gap": "0"
+            },
+            ".navbar-nav .dropdown-item": {
+              "position": "relative",
+              "display": "flex",
+              "align-items": "center",
+              "gap": "8px",
+              "width": "100%",
+              "margin": "0",
+              "border-radius": "0",
+              "color": "#0c0c0c",
+              "white-space": "normal",
+              "text-decoration": "none",
+              "transition": "background-color 0.3s",
+              "&:focus-visible": {
+                "outline-offset": "-2px"
+              }
+            },
+            ".navbar .dropdown-toggle::after": {
+              "content": "\"\"",
+              "flex": "none",
+              "position": "static",
+              "width": "10px",
+              "height": "10px",
+              "margin": "0 0 0 6px",
+              "border": "0",
+              "vertical-align": "middle",
+              "background": "currentColor",
+              "mask": "~\"url('data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27 fill=%27none%27 stroke=%27%23000%27 stroke-width=%271.6%27%3E%3Cpath d=%27M5 2.5 10.5 8 5 13.5%27/%3E%3C/svg%3E') center / contain no-repeat\"",
+              "transform": "rotate(90deg)",
+              "transition": "transform 0.35s cubic-bezier(0.7, 0, 0.2, 1)"
+            },
+            ".navbar .dropdown-toggle.show::after": {
+              "transform": "rotate(-90deg)"
+            },
+            ".navbar-buttons": {
+              "flex-shrink": "0",
+              "margin": "-0.6rem"
+            },
+            ".navbar-toggler": {
+              "display": "none",
+              "position": "relative",
+              "place-items": "center",
+              "flex": "none",
+              "align-self": "center",
+              "width": "44px",
+              "height": "44px",
+              "margin": "0",
+              "padding": "0",
+              "border": "1px solid @togglerColor",
+              "border-radius": "0",
+              "background": "transparent",
+              "color": "@togglerColor",
+              "box-shadow": "none !important",
+              ".navbar-toggler__icon": {
+                "width": "20px",
+                "height": "20px",
+                "fill": "none",
+                "stroke": "currentColor",
+                "stroke-width": "1.5"
+              }
+            },
+            ".navbar-toggler__close": {
+              "display": "none"
+            },
+            ".navbar.opened .navbar-toggler__open": {
+              "display": "none"
+            },
+            ".navbar.opened .navbar-toggler__close": {
+              "display": "block"
+            },
+            "@media (max-width: 991px)": {
+              ".navbar__wrap": {
+                "gap": "10px",
+                "min-height": "56px"
+              },
+              ".navbar": {
+                "min-height": "56px"
+              },
+              ".navbar .navbar-brand": {
+                "flex-shrink": "1",
+                "min-width": "0",
+                "margin-right": "auto"
+              },
+              ".nav-link::before": {
+                "display": "none"
+              },
+              ".navbar .navbar-buttons": {
+                "margin": "20px 0 28px",
+                "padding": "0 16px"
+              },
+              ".navbar-toggler": {
+                "display": "inline-grid"
+              },
+              ".navbar .navbar-collapse": {
+                "position": "absolute",
+                "top": "100%",
+                "left": "0",
+                "right": "0",
+                "max-height": "~\"calc(var(--l-screen) - 70px)\"",
+                "overflow-y": "auto",
+                "border-top": "1px solid @lineColor",
+                "border-bottom": "1px solid @lineColor",
+                "background": "fade(@menuColor, @menuOpacity * 100%)",
+                "color": "#0c0c0c",
+                "transition": "none",
+                "& when (@menuOpacity < 1)": {
+                  "-webkit-backdrop-filter": "blur(12px)",
+                  "backdrop-filter": "blur(12px)"
+                },
+                "overscroll-behavior": "contain"
+              },
+              "html:not(.is-builder):has(& .navbar-collapse.show), html:not(.is-builder):has(& .navbar-collapse.show) body": {
+                "overflow": "hidden"
+              },
+              ".navbar-nav": {
+                "align-items": "stretch",
+                "gap": "0",
+                "margin": "8px 16px 0"
+              },
+              ".navbar-nav .nav-link": {
+                "display": "flex",
+                "justify-content": "flex-start",
+                "min-height": "56px",
+                "padding": "0 4px !important",
+                "border-bottom": "1px solid @lineColor",
+                "color": "#0c0c0c"
+              },
+              ".navbar .dropdown > .dropdown-menu": {
+                "display": "none",
+                "position": "static",
+                "gap": "6px",
+                "margin": "6px 0 10px 12px",
+                "padding": "0",
+                "border": "0",
+                "border-radius": "0",
+                "background": "transparent",
+                "box-shadow": "none",
+                "transform": "none"
+              },
+              ".navbar .dropdown > .dropdown-menu.show, html.is-builder & .navbar .dropdown.open > .dropdown-menu": {
+                "display": "flex"
+              },
+              "html.is-builder & .navbar .dropdown.open > .dropdown-toggle::after": {
+                "transform": "rotate(-90deg)"
+              },
+              ".navbar-nav .dropdown-item": {
+                "min-height": "46px",
+                "padding": "0 16px !important",
+                "border": "1px solid @lineColor",
+                "background-color": "fade(@submenuColor, @submenuOpacity * 100%)",
+                "color": "#0c0c0c",
+                "white-space": "normal"
+              },
+              ".navbar-nav .nav-link.dropdown-toggle::after, .navbar-nav .dropdown-item.dropdown-toggle::after": {
+                "width": "12px",
+                "height": "12px",
+                "margin-left": "10px"
+              }
+            },
+            ".navbar .navbar-brand, .navbar .navbar-caption-wrap, .navbar .navbar-collapse, .navbar .navbar-nav, .navbar .nav-item": {
+              "min-width": "0"
+            },
+            ".navbar .navbar-caption, .navbar .nav-link, .navbar .dropdown-item": {
+              "white-space": "normal",
+              "overflow-wrap": "anywhere",
+              "max-width": "100%",
+              "min-width": "0"
+            }
+          },
+          "_name": "menu01",
+          "_sourceTheme": "originm5",
+          "_customHTML": "<section data-lc-v1=\"\" data-lc-section=\"menu01\" data-bs-version=\"5.1\" class=\"menu01 menu\" group=\"Menu\" plugins=\"DropDown,livecss-v1\" data-lc-menu=\"autohide\" always-top global once=\"menu\" not-draggable position-absolute>\n    <mbr-parameters>\n        <header>Bar</header>\n        <input type=\"checkbox\" title=\"Sticky\" name=\"sticky\" checked>\n        <input type=\"checkbox\" title=\"Full Width\" name=\"fullWidth\">\n        <input type=\"checkbox\" title=\"Hide on Scroll Down\" name=\"autoHide\" condition=\"sticky\">\n        <input type=\"color\" title=\"Color\" name=\"barColor\" value=\"#00b6bc\">\n        <input type=\"range\" title=\"Opacity\" name=\"barOpacity\" min=\"0\" max=\"1\" step=\"0.05\" value=\"1\">\n        <input type=\"checkbox\" title=\"Bottom Line\" name=\"showLine\">\n        <input type=\"color\" title=\"Line Color\" name=\"lineColor\" value=\"#fef4e5\">\n        <header>Brand</header>\n        <input type=\"checkbox\" title=\"Logo\" name=\"showLogo\" checked>\n        <input type=\"range\" title=\"Logo Size\" inline name=\"logoSize\" min=\"1\" max=\"6\" step=\"0.1\" value=\"2.8\" condition=\"showLogo\">\n        <input type=\"checkbox\" title=\"Name\" name=\"showBrand\" checked>\n        <header>Menu Items</header>\n        <input type=\"checkbox\" title=\"Menu Items\" name=\"showItems\" checked>\n        <input type=\"color\" title=\"Submenu Color\" name=\"submenuColor\" value=\"#ffffff\" condition=\"showItems\">\n        <input type=\"range\" title=\"Submenu Opacity\" name=\"submenuOpacity\" min=\"0\" max=\"1\" step=\"0.05\" value=\"1\" condition=\"showItems\">\n        <header>Button</header>\n        <input type=\"checkbox\" title=\"Button\" name=\"showButtons\" checked>\n        <header>Toggler</header>\n        <input type=\"color\" title=\"Color\" name=\"togglerColor\" value=\"#0c0c0c\">\n        <input type=\"color\" title=\"Mobile Menu Fill\" name=\"menuColor\" value=\"#fef4e5\">\n        <input type=\"range\" title=\"Mobile Menu Opacity\" name=\"menuOpacity\" min=\"0\" max=\"1\" step=\"0.05\" value=\"1\">\n    </mbr-parameters>\n    <nav class=\"navbar navbar-dropdown navbar-expand-lg\" mbr-class=\"{'navbar-fixed-top': sticky, 'is-autohide': sticky && autoHide}\">\n        <div class=\"navbar__wrap\" mbr-class=\"{'container': !fullWidth, 'container-fluid': fullWidth}\">\n            <div class=\"navbar-brand\">\n                <span mbr-if=\"showLogo\" class=\"navbar-logo\">\n                    \n                        <img class=\"navbar-logo__img\" src=\"@PROJECT_PATH@/assets/images/cinap-89x89.png\" alt=\"CINAP\" mbr-style=\"{'height': logoSize + 'rem'}\">\n                    \n                </span>\n                <span mbr-if=\"showBrand\" mbr-buttons mbr-theme-style=\"display-7\" class=\"navbar-caption-wrap\" data-toolbar=\"-mbrBtnMove,-mbrBtnAdd,-mbrBtnRemove,-iconFont\"><a class=\"navbar-caption text-primary\" href=\"index.html\" data-app-selector=\".navbar-caption\" data-app-placeholder=\"Type Text\">CINAP</a></span>\n            </div>\n            <div class=\"collapse navbar-collapse\" id=\"navbarSupportedContent\" mbr-if=\"showItems || showButtons\">\n                <ul mbr-menu class=\"navbar-nav nav-dropdown\" mbr-theme-style=\"display-4\" mbr-if=\"showItems\"><li class=\"nav-item\">\n                        <a class=\"nav-link link text-primary\" href=\"about.html\" data-app-selector=\".nav-link,.dropdown-item\" data-app-placeholder=\"Type Text\">About</a>\n                    </li>\n                    <li class=\"nav-item\">\n                        <a class=\"nav-link link text-primary\" href=\"leadership.html\" data-app-selector=\".nav-link,.dropdown-item\" data-app-placeholder=\"Type Text\">Leadership</a>\n                    </li>\n                    <li class=\"nav-item\">\n                        <a class=\"nav-link link text-primary\" href=\"affiliates.html\" data-app-selector=\".nav-link,.dropdown-item\" data-app-placeholder=\"Type Text\">Affiliates</a>\n                    </li>\n                    <li class=\"nav-item\">\n                        <a class=\"nav-link link text-primary\" href=\"contact.html\" data-app-selector=\".nav-link,.dropdown-item\" data-app-placeholder=\"Type Text\">Contact</a>\n                    </li></ul>\n                <div mbr-if=\"showButtons\" mbr-buttons mbr-theme-style=\"display-4\" class=\"navbar-buttons mbr-section-btn\"><a class=\"btn btn-primary-outline\" href=\"https://www.youtube.com/@CINAP246\" data-app-placeholder=\"Type Text\" target=\"_blank\">Watch Live!</a></div>\n            </div>\n            <button class=\"navbar-toggler\" type=\"button\" data-toggle=\"collapse\" data-bs-toggle=\"collapse\" data-target=\"#navbarSupportedContent\" data-bs-target=\"#navbarSupportedContent\" aria-controls=\"navbarSupportedContent\" aria-expanded=\"false\" aria-label=\"Toggle navigation\" mbr-if=\"showItems || showButtons\">\n                <svg class=\"navbar-toggler__icon navbar-toggler__open\" viewBox=\"0 0 20 20\" aria-hidden=\"true\"><path d=\"M2 6h16M2 14h16\"></path></svg>\n                <svg class=\"navbar-toggler__icon navbar-toggler__close\" viewBox=\"0 0 20 20\" aria-hidden=\"true\"><path d=\"M4 4l12 12M16 4L4 16\"></path></svg>\n            </button>\n        </div>\n    </nav>\n</section>",
+          "_cid": "vFp8tLe7TH",
+          "_anchor": "menu01-2",
+          "_protectedParams": [],
+          "_global": true,
+          "_once": "menu",
+          "_params": {}
+        },
+        {
+          "alias": false,
+          "_styles": {
+            "padding-top": "(@paddingTop * 1rem)",
+            "padding-bottom": "(@paddingBottom * 1rem)",
+            "& when (@bg-type = 'color')": {
+              "background-color": "@bg-value"
+            },
+            "& when (@bg-type = 'image')": {
+              "background-image": "url(@bg-value)"
+            },
+            ".mbr-fallback-image.disabled": {
+              "display": "none"
+            },
+            ".mbr-fallback-image": {
+              "display": "block",
+              "background-size": "cover",
+              "background-position": "center center",
+              "width": "100%",
+              "height": "100%",
+              "position": "absolute",
+              "top": "0",
+              "& when (@bg-type = 'video')": {
+                "background-image": "url(@fallBackImage)"
+              }
+            },
+            ".content-wrapper": {
+              "background": "@cardColor",
+              "@media (max-width: 991px)": {
+                ".row": {
+                  "flex-direction": "column-reverse"
+                },
+                ".image-wrapper": {
+                  "margin-bottom": "2rem"
+                }
+              },
+              "@media (max-width: 767px)": {
+                "padding": "1rem"
+              },
+              "@media (min-width: 768px) and (max-width: 991px)": {
+                "padding": "2rem"
+              },
+              "@media (min-width: 992px)": {
+                "padding": "5rem 3rem",
+                ".text-wrapper": {
+                  "padding-right": "2rem"
+                }
+              }
+            },
+            ".image-wrapper img": {
+              "width": "100%",
+              "object-fit": "cover"
+            }
+          },
+          "_name": "features16",
+          "_sourceTheme": "mobirise5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"features16\" group=\"Features\" data-bg-video=\"{{bg.type == 'video' && bg.value.url}}\" mbr-class=\"{'mbr-parallax-background': bg.parallax}\">\n\n    <mbr-parameters>\n        <header>Size</header>\n        <input type=\"checkbox\" title=\"Full Width\" name=\"fullWidth\">\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" step=\"1\" value=\"6\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" step=\"1\" value=\"6\">\n        <input type=\"range\" name=\"imageWidth\" title=\"Image\" min=\"4\" max=\"8\" step=\"1\" value=\"4\">\n        <header>Show/Hide</header>\n        <input type=\"checkbox\" title=\"Title\" name=\"showTitle\" checked>\n        <input type=\"checkbox\" title=\"Text\" name=\"showText\" checked>\n        <input type=\"checkbox\" title=\"Buttons\" name=\"showButtons\">\n        <input type=\"color\" title=\"Card Color\" name=\"cardColor\" value=\"#acd6fe\" selected>\n        <header>Background</header>\n        <fieldset type=\"background\" name=\"bg\" parallax>\n            <input type=\"image\" title=\"Image\" value=\"@PROJECT_PATH@/assets/images/bridgetown-588x521.jpg\" selected parallax>\n            <input type=\"color\" title=\"Color\" value=\"#ffffff\">\n            <input type=\"video\" title=\"Video\" value=\"https://vimeo.com/428046504\">\n        </fieldset>\n        <header condition=\"bg.type === 'video'\">Fallback Image</header>\n        <input type=\"image\" title=\"Fallback Image\" value=\"../_images/background13.jpg\" name=\"fallBackImage\" condition=\"bg.type === 'video'\">\n        <input type=\"checkbox\" title=\"Overlay\" name=\"overlay\" condition=\"bg.type !== 'color'\">\n        <input type=\"color\" title=\"Overlay Color\" name=\"overlayColor\" value=\"#ffffff\" condition=\"overlay && bg.type !== 'color'\">\n        <input type=\"range\" inline title=\"Opacity\" name=\"overlayOpacity\" min=\"0\" max=\"1\" step=\"0.1\" value=\"0\" condition=\"overlay && bg.type !== 'color'\">\n    </mbr-parameters>\n\n    <div class=\"mbr-fallback-image disabled\" mbr-if=\"bg.type == 'video'\"></div>\n    <div class=\"mbr-overlay\" mbr-if=\"overlay && bg.type!== 'color'\" mbr-style=\"{'opacity': overlayOpacity, 'background-color': overlayColor}\">\n    </div>\n    <div mbr-class=\"{'container': !fullWidth, 'container-fluid': fullWidth}\">\n        <div class=\"content-wrapper\">\n            <div class=\"row align-items-center\">\n                <div class=\"col-12 col-lg\">\n                    <div class=\"text-wrapper\">\n                        <h3 class=\"card-title mbr-fonts-style\" mbr-theme-style=\"display-2\" mbr-if=\"showTitle\" data-app-selector=\".card-title\">\n                            <b>About CINAP</b></h3>\n                        <p class=\"mbr-text mbr-fonts-style mb-4\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">The Caribbean International Network of Apostles &amp; Prophets is a global network of apostolic and prophetic ministries.<br><br>The network was founded in January 2027 by Apostle Kerry W. Mason under the leading of the Holy Spirit.<br><br>The network is headquartered in Bridgetown, Barbados.<br><br>The network currently has ministries in Barbados, Jamaica, Guyana, Grenada and other ministries in other territories are slated to become affiliated with CINAP.</p>\n                        <div mbr-buttons mbr-theme-style=\"display-4\" class=\"mbr-section-btn mt-3\" mbr-if=\"showButtons\">\n                            <a class=\"btn btn-warning\" href=\"https://mobiri.se\" data-app-placeholder=\"Type Text\">Learn more</a>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"col-12 col-lg-{{imageWidth}}\">\n                    <div class=\"image-wrapper\">\n                        <img src=\"@PROJECT_PATH@/assets/images/mbr-568x379.jpg\" alt=\"Mobirise Website Builder\">\n                    </div>\n                </div>\n            </div>\n        </div>\n    </div>\n</section>",
+          "_cid": "vFpf84D7nS",
+          "_anchor": "features16-3",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {}
+        }
+      ]
+    },
+    "leadership.html": {
+      "settings": {
+        "title": "Leadership",
+        "meta_descr": "Leadership",
+        "header_custom": "",
+        "footer_custom": "",
+        "html_before": "",
+        "order": "2"
+      },
+      "components": [
+        {
+          "alias": false,
+          "_styles": {
+            "position": "relative",
+            "z-index": "1000",
+            "width": "100%",
+            ":where(:is(.navbar-nav))": {
+              "margin": "0",
+              "padding": "0"
+            },
+            ":where(:is(.navbar-logo__img)), :where(:is(.navbar-toggler__icon))": {
+              "display": "block",
+              "max-width": "100%"
+            },
+            ":where(:is(.navbar-toggler))": {
+              "font": "inherit",
+              "color": "inherit",
+              "cursor": "pointer"
+            },
+            "@media (max-width: 991.98px)": {
+              ".navbar .navbar-collapse.show": {
+                "justify-content": "flex-start"
+              },
+              ".navbar .navbar-collapse.show > *": {
+                "flex-shrink": "0"
+              }
+            },
+            ".navbar": {
+              "position": "absolute",
+              "top": "0",
+              "left": "0",
+              "right": "0",
+              "min-height": "64px",
+              "padding": "0 !important",
+              "border": "0 !important",
+              "& when (@showLine)": {
+                "border-bottom": "1px solid @lineColor !important"
+              },
+              "border-radius": "0",
+              "background": "transparent !important",
+              "isolation": "isolate",
+              "&::before": {
+                "content": "\"\"",
+                "position": "absolute",
+                "inset": "0",
+                "z-index": "-1",
+                "background": "fade(@barColor, @barOpacity * 100%)",
+                "pointer-events": "none",
+                "& when (@barOpacity < 1)": {
+                  "-webkit-backdrop-filter": "blur(12px)",
+                  "backdrop-filter": "blur(12px)"
+                }
+              },
+              "box-shadow": "none !important",
+              "color": "#0c0c0c",
+              "transition": "transform 0.45s cubic-bezier(0.7, 0, 0.2, 1)",
+              "&.navbar-fixed-top": {
+                "position": "fixed"
+              },
+              "&[data-hidden]": {
+                "transform": "translateY(-101%)"
+              }
+            },
+            "body.rounded-canvas &, body.scaled &": {
+              ".navbar.navbar-fixed-top": {
+                "position": "absolute"
+              }
+            },
+            ".navbar .navbar__wrap": {
+              "max-width": "none",
+              "padding-left": "16px",
+              "padding-right": "16px",
+              "@media (min-width: 768px)": {
+                "padding-left": "32px",
+                "padding-right": "32px"
+              }
+            },
+            "@media (min-width: 768px)": {
+              ".navbar .navbar__wrap.container": {
+                "padding-left": "~\"calc(32px + (100% - 64px - 11 * clamp(12px, 1.6vw, 24px)) / 12 + clamp(12px, 1.6vw, 24px))\"",
+                "padding-right": "~\"calc(32px + (100% - 64px - 11 * clamp(12px, 1.6vw, 24px)) / 12 + clamp(12px, 1.6vw, 24px))\""
+              }
+            },
+            ".navbar__wrap": {
+              "position": "relative",
+              "display": "flex",
+              "flex-wrap": "nowrap",
+              "align-items": "center",
+              "justify-content": "space-between",
+              "gap": "16px",
+              "min-height": "64px"
+            },
+            ".navbar .navbar-brand": {
+              "display": "inline-flex",
+              "flex-shrink": "1",
+              "align-items": "center",
+              "gap": "12px",
+              "margin": "0 auto 0 0",
+              "padding": "0"
+            },
+            ".navbar .navbar-logo": {
+              "display": "inline-flex",
+              "align-self": "center",
+              "flex-shrink": "0"
+            },
+            ".navbar .navbar-logo__link": {
+              "display": "inline-flex"
+            },
+            ".navbar .navbar-logo__img": {
+              "display": "block",
+              "width": "auto"
+            },
+            ".navbar .navbar-caption": {
+              "color": "#0c0c0c",
+              "white-space": "normal",
+              "text-decoration": "none"
+            },
+            ".navbar-nav": {
+              "align-items": "center",
+              "gap": "6px",
+              "margin": "0 0 0 auto",
+              "padding": "0"
+            },
+            ".nav-item": {
+              "padding": "0 !important"
+            },
+            ".nav-link": {
+              "position": "relative",
+              "display": "inline-flex",
+              "align-items": "center",
+              "min-height": "44px",
+              "margin": "0 !important",
+              "padding": "0 12px !important",
+              "color": "#0c0c0c",
+              "white-space": "normal",
+              "&::before": {
+                "content": "\"\"",
+                "position": "absolute",
+                "left": "12px",
+                "right": "12px",
+                "bottom": "10px",
+                "height": "1px",
+                "background": "currentColor",
+                "transform": "scaleX(0)",
+                "transform-origin": "0 50%",
+                "transition": "transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1)",
+                "pointer-events": "none"
+              }
+            },
+            "@media (hover: hover)": {
+              ".navbar-nav > .nav-item > .nav-link:hover::before": {
+                "transform": "scaleX(1)"
+              },
+              ".navbar-nav .dropdown-item:hover": {
+                "color": "#0c0c0c",
+                "background-color": "fade(contrast(@submenuColor, #0c0c0c, #ffffff), 8%)"
+              }
+            },
+            ".dropdown-menu": {
+              "--bs-dropdown-color": "inherit",
+              "--bs-dropdown-bg": "transparent",
+              "--bs-dropdown-border-width": "0",
+              "--bs-dropdown-link-color": "inherit",
+              "--bs-dropdown-link-hover-color": "inherit",
+              "--bs-dropdown-link-hover-bg": "transparent",
+              "--bs-dropdown-link-active-color": "inherit",
+              "--bs-dropdown-link-active-bg": "transparent",
+              "min-width": "0",
+              "margin": "0",
+              "color": "#0c0c0c",
+              "text-align": "left"
+            },
+            ".navbar .dropdown > .dropdown-menu.show": {
+              "display": "flex"
+            },
+            "@media (min-width: 992px)": {
+              ".navbar .dropdown.open > .dropdown-menu": {
+                "display": "flex"
+              },
+              ".navbar .dropdown.open > .dropdown-toggle::after": {
+                "transform": "rotate(-90deg)"
+              },
+              ".navbar .navbar-collapse": {
+                "flex-grow": "1",
+                "align-items": "center",
+                "justify-content": "flex-end",
+                "gap": "18px"
+              },
+              ".navbar-nav .dropdown": {
+                "position": "relative"
+              },
+              ".navbar .dropdown > .dropdown-menu": {
+                "position": "absolute",
+                "top": "~\"calc(100% + 10px)\"",
+                "left": "0",
+                "right": "auto",
+                "padding": "6px 0",
+                "border": "0",
+                "border-radius": "0",
+                "background": "fade(@submenuColor, @submenuOpacity * 100%)",
+                "box-shadow": "none",
+                "& when (@submenuOpacity < 1)": {
+                  "-webkit-backdrop-filter": "blur(12px)",
+                  "backdrop-filter": "blur(12px)"
+                },
+                "&::before": {
+                  "content": "\"\"",
+                  "position": "absolute",
+                  "left": "0",
+                  "right": "0",
+                  "bottom": "100%",
+                  "height": "12px"
+                },
+                "width": "max-content",
+                "max-width": "~\"min(22rem, calc(100vw - 32px))\""
+              },
+              ".navbar .dropdown-menu > *": {
+                "position": "relative"
+              },
+              ".navbar .dropdown-menu > * + *::before": {
+                "content": "\"\"",
+                "position": "absolute",
+                "top": "0",
+                "left": "16px",
+                "right": "16px",
+                "border-top": "1px solid @lineColor",
+                "pointer-events": "none"
+              },
+              ".navbar-nav > .nav-item:last-child > .dropdown-menu": {
+                "left": "auto",
+                "right": "0"
+              },
+              ".navbar .dropdown-menu .dropdown > .dropdown-menu": {
+                "top": "-7px",
+                "left": "~\"calc(100% + 8px)\"",
+                "right": "auto",
+                "&::before": {
+                  "top": "0",
+                  "bottom": "0",
+                  "left": "auto",
+                  "right": "100%",
+                  "width": "12px",
+                  "height": "auto"
+                }
+              },
+              ".navbar-nav .dropdown-item": {
+                "min-height": "42px",
+                "padding": "0 16px !important"
+              },
+              ".navbar .dropdown-menu .dropdown > .dropdown-toggle::after": {
+                "margin": "0 -4px 0 auto",
+                "transform": "none"
+              },
+              ".navbar .dropdown-menu .dropdown.open > .dropdown-toggle::after, .navbar .dropdown-menu .dropdown > .dropdown-toggle.show::after": {
+                "transform": "rotate(180deg)"
+              },
+              ".navbar .navbar-nav": {
+                "flex-wrap": "wrap"
+              }
+            },
+            ".navbar-nav .dropdown-menu": {
+              "flex-direction": "column",
+              "gap": "0"
+            },
+            ".navbar-nav .dropdown-item": {
+              "position": "relative",
+              "display": "flex",
+              "align-items": "center",
+              "gap": "8px",
+              "width": "100%",
+              "margin": "0",
+              "border-radius": "0",
+              "color": "#0c0c0c",
+              "white-space": "normal",
+              "text-decoration": "none",
+              "transition": "background-color 0.3s",
+              "&:focus-visible": {
+                "outline-offset": "-2px"
+              }
+            },
+            ".navbar .dropdown-toggle::after": {
+              "content": "\"\"",
+              "flex": "none",
+              "position": "static",
+              "width": "10px",
+              "height": "10px",
+              "margin": "0 0 0 6px",
+              "border": "0",
+              "vertical-align": "middle",
+              "background": "currentColor",
+              "mask": "~\"url('data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27 fill=%27none%27 stroke=%27%23000%27 stroke-width=%271.6%27%3E%3Cpath d=%27M5 2.5 10.5 8 5 13.5%27/%3E%3C/svg%3E') center / contain no-repeat\"",
+              "transform": "rotate(90deg)",
+              "transition": "transform 0.35s cubic-bezier(0.7, 0, 0.2, 1)"
+            },
+            ".navbar .dropdown-toggle.show::after": {
+              "transform": "rotate(-90deg)"
+            },
+            ".navbar-buttons": {
+              "flex-shrink": "0",
+              "margin": "-0.6rem"
+            },
+            ".navbar-toggler": {
+              "display": "none",
+              "position": "relative",
+              "place-items": "center",
+              "flex": "none",
+              "align-self": "center",
+              "width": "44px",
+              "height": "44px",
+              "margin": "0",
+              "padding": "0",
+              "border": "1px solid @togglerColor",
+              "border-radius": "0",
+              "background": "transparent",
+              "color": "@togglerColor",
+              "box-shadow": "none !important",
+              ".navbar-toggler__icon": {
+                "width": "20px",
+                "height": "20px",
+                "fill": "none",
+                "stroke": "currentColor",
+                "stroke-width": "1.5"
+              }
+            },
+            ".navbar-toggler__close": {
+              "display": "none"
+            },
+            ".navbar.opened .navbar-toggler__open": {
+              "display": "none"
+            },
+            ".navbar.opened .navbar-toggler__close": {
+              "display": "block"
+            },
+            "@media (max-width: 991px)": {
+              ".navbar__wrap": {
+                "gap": "10px",
+                "min-height": "56px"
+              },
+              ".navbar": {
+                "min-height": "56px"
+              },
+              ".navbar .navbar-brand": {
+                "flex-shrink": "1",
+                "min-width": "0",
+                "margin-right": "auto"
+              },
+              ".nav-link::before": {
+                "display": "none"
+              },
+              ".navbar .navbar-buttons": {
+                "margin": "20px 0 28px",
+                "padding": "0 16px"
+              },
+              ".navbar-toggler": {
+                "display": "inline-grid"
+              },
+              ".navbar .navbar-collapse": {
+                "position": "absolute",
+                "top": "100%",
+                "left": "0",
+                "right": "0",
+                "max-height": "~\"calc(var(--l-screen) - 70px)\"",
+                "overflow-y": "auto",
+                "border-top": "1px solid @lineColor",
+                "border-bottom": "1px solid @lineColor",
+                "background": "fade(@menuColor, @menuOpacity * 100%)",
+                "color": "#0c0c0c",
+                "transition": "none",
+                "& when (@menuOpacity < 1)": {
+                  "-webkit-backdrop-filter": "blur(12px)",
+                  "backdrop-filter": "blur(12px)"
+                },
+                "overscroll-behavior": "contain"
+              },
+              "html:not(.is-builder):has(& .navbar-collapse.show), html:not(.is-builder):has(& .navbar-collapse.show) body": {
+                "overflow": "hidden"
+              },
+              ".navbar-nav": {
+                "align-items": "stretch",
+                "gap": "0",
+                "margin": "8px 16px 0"
+              },
+              ".navbar-nav .nav-link": {
+                "display": "flex",
+                "justify-content": "flex-start",
+                "min-height": "56px",
+                "padding": "0 4px !important",
+                "border-bottom": "1px solid @lineColor",
+                "color": "#0c0c0c"
+              },
+              ".navbar .dropdown > .dropdown-menu": {
+                "display": "none",
+                "position": "static",
+                "gap": "6px",
+                "margin": "6px 0 10px 12px",
+                "padding": "0",
+                "border": "0",
+                "border-radius": "0",
+                "background": "transparent",
+                "box-shadow": "none",
+                "transform": "none"
+              },
+              ".navbar .dropdown > .dropdown-menu.show, html.is-builder & .navbar .dropdown.open > .dropdown-menu": {
+                "display": "flex"
+              },
+              "html.is-builder & .navbar .dropdown.open > .dropdown-toggle::after": {
+                "transform": "rotate(-90deg)"
+              },
+              ".navbar-nav .dropdown-item": {
+                "min-height": "46px",
+                "padding": "0 16px !important",
+                "border": "1px solid @lineColor",
+                "background-color": "fade(@submenuColor, @submenuOpacity * 100%)",
+                "color": "#0c0c0c",
+                "white-space": "normal"
+              },
+              ".navbar-nav .nav-link.dropdown-toggle::after, .navbar-nav .dropdown-item.dropdown-toggle::after": {
+                "width": "12px",
+                "height": "12px",
+                "margin-left": "10px"
+              }
+            },
+            ".navbar .navbar-brand, .navbar .navbar-caption-wrap, .navbar .navbar-collapse, .navbar .navbar-nav, .navbar .nav-item": {
+              "min-width": "0"
+            },
+            ".navbar .navbar-caption, .navbar .nav-link, .navbar .dropdown-item": {
+              "white-space": "normal",
+              "overflow-wrap": "anywhere",
+              "max-width": "100%",
+              "min-width": "0"
+            }
+          },
+          "_name": "menu01",
+          "_sourceTheme": "originm5",
+          "_customHTML": "<section data-lc-v1=\"\" data-lc-section=\"menu01\" data-bs-version=\"5.1\" class=\"menu01 menu\" group=\"Menu\" plugins=\"DropDown,livecss-v1\" data-lc-menu=\"autohide\" always-top global once=\"menu\" not-draggable position-absolute>\n    <mbr-parameters>\n        <header>Bar</header>\n        <input type=\"checkbox\" title=\"Sticky\" name=\"sticky\" checked>\n        <input type=\"checkbox\" title=\"Full Width\" name=\"fullWidth\">\n        <input type=\"checkbox\" title=\"Hide on Scroll Down\" name=\"autoHide\" condition=\"sticky\">\n        <input type=\"color\" title=\"Color\" name=\"barColor\" value=\"#00b6bc\">\n        <input type=\"range\" title=\"Opacity\" name=\"barOpacity\" min=\"0\" max=\"1\" step=\"0.05\" value=\"1\">\n        <input type=\"checkbox\" title=\"Bottom Line\" name=\"showLine\">\n        <input type=\"color\" title=\"Line Color\" name=\"lineColor\" value=\"#fef4e5\">\n        <header>Brand</header>\n        <input type=\"checkbox\" title=\"Logo\" name=\"showLogo\" checked>\n        <input type=\"range\" title=\"Logo Size\" inline name=\"logoSize\" min=\"1\" max=\"6\" step=\"0.1\" value=\"2.8\" condition=\"showLogo\">\n        <input type=\"checkbox\" title=\"Name\" name=\"showBrand\" checked>\n        <header>Menu Items</header>\n        <input type=\"checkbox\" title=\"Menu Items\" name=\"showItems\" checked>\n        <input type=\"color\" title=\"Submenu Color\" name=\"submenuColor\" value=\"#ffffff\" condition=\"showItems\">\n        <input type=\"range\" title=\"Submenu Opacity\" name=\"submenuOpacity\" min=\"0\" max=\"1\" step=\"0.05\" value=\"1\" condition=\"showItems\">\n        <header>Button</header>\n        <input type=\"checkbox\" title=\"Button\" name=\"showButtons\" checked>\n        <header>Toggler</header>\n        <input type=\"color\" title=\"Color\" name=\"togglerColor\" value=\"#0c0c0c\">\n        <input type=\"color\" title=\"Mobile Menu Fill\" name=\"menuColor\" value=\"#fef4e5\">\n        <input type=\"range\" title=\"Mobile Menu Opacity\" name=\"menuOpacity\" min=\"0\" max=\"1\" step=\"0.05\" value=\"1\">\n    </mbr-parameters>\n    <nav class=\"navbar navbar-dropdown navbar-expand-lg\" mbr-class=\"{'navbar-fixed-top': sticky, 'is-autohide': sticky && autoHide}\">\n        <div class=\"navbar__wrap\" mbr-class=\"{'container': !fullWidth, 'container-fluid': fullWidth}\">\n            <div class=\"navbar-brand\">\n                <span mbr-if=\"showLogo\" class=\"navbar-logo\">\n                    \n                        <img class=\"navbar-logo__img\" src=\"@PROJECT_PATH@/assets/images/cinap-89x89.png\" alt=\"CINAP\" mbr-style=\"{'height': logoSize + 'rem'}\">\n                    \n                </span>\n                <span mbr-if=\"showBrand\" mbr-buttons mbr-theme-style=\"display-7\" class=\"navbar-caption-wrap\" data-toolbar=\"-mbrBtnMove,-mbrBtnAdd,-mbrBtnRemove,-iconFont\"><a class=\"navbar-caption text-primary\" href=\"index.html\" data-app-selector=\".navbar-caption\" data-app-placeholder=\"Type Text\">CINAP</a></span>\n            </div>\n            <div class=\"collapse navbar-collapse\" id=\"navbarSupportedContent\" mbr-if=\"showItems || showButtons\">\n                <ul mbr-menu class=\"navbar-nav nav-dropdown\" mbr-theme-style=\"display-4\" mbr-if=\"showItems\"><li class=\"nav-item\">\n                        <a class=\"nav-link link text-primary\" href=\"about.html\" data-app-selector=\".nav-link,.dropdown-item\" data-app-placeholder=\"Type Text\">About</a>\n                    </li>\n                    <li class=\"nav-item\">\n                        <a class=\"nav-link link text-primary\" href=\"leadership.html\" data-app-selector=\".nav-link,.dropdown-item\" data-app-placeholder=\"Type Text\">Leadership</a>\n                    </li>\n                    <li class=\"nav-item\">\n                        <a class=\"nav-link link text-primary\" href=\"affiliates.html\" data-app-selector=\".nav-link,.dropdown-item\" data-app-placeholder=\"Type Text\">Affiliates</a>\n                    </li>\n                    <li class=\"nav-item\">\n                        <a class=\"nav-link link text-primary\" href=\"contact.html\" data-app-selector=\".nav-link,.dropdown-item\" data-app-placeholder=\"Type Text\">Contact</a>\n                    </li></ul>\n                <div mbr-if=\"showButtons\" mbr-buttons mbr-theme-style=\"display-4\" class=\"navbar-buttons mbr-section-btn\"><a class=\"btn btn-primary-outline\" href=\"https://www.youtube.com/@CINAP246\" data-app-placeholder=\"Type Text\" target=\"_blank\">Watch Live!</a></div>\n            </div>\n            <button class=\"navbar-toggler\" type=\"button\" data-toggle=\"collapse\" data-bs-toggle=\"collapse\" data-target=\"#navbarSupportedContent\" data-bs-target=\"#navbarSupportedContent\" aria-controls=\"navbarSupportedContent\" aria-expanded=\"false\" aria-label=\"Toggle navigation\" mbr-if=\"showItems || showButtons\">\n                <svg class=\"navbar-toggler__icon navbar-toggler__open\" viewBox=\"0 0 20 20\" aria-hidden=\"true\"><path d=\"M2 6h16M2 14h16\"></path></svg>\n                <svg class=\"navbar-toggler__icon navbar-toggler__close\" viewBox=\"0 0 20 20\" aria-hidden=\"true\"><path d=\"M4 4l12 12M16 4L4 16\"></path></svg>\n            </button>\n        </div>\n    </nav>\n</section>",
+          "_cid": "vFph0qalNE",
+          "_anchor": "menu01-4",
+          "_protectedParams": [],
+          "_global": true,
+          "_once": "menu",
+          "_params": {}
+        },
+        {
+          "alias": false,
+          "_styles": {
+            "padding-top": "(@paddingTop * 1rem)",
+            "padding-bottom": "(@paddingBottom * 1rem)",
+            "& when (@bg-type = 'color')": {
+              "background-color": "@bg-value"
+            },
+            "& when (@bg-type = 'image')": {
+              "background-image": "url(@bg-value)"
+            },
+            ".mbr-fallback-image.disabled": {
+              "display": "none"
+            },
+            ".mbr-fallback-image": {
+              "display": "block",
+              "background-size": "cover",
+              "background-position": "center center",
+              "width": "100%",
+              "height": "100%",
+              "position": "absolute",
+              "top": "0",
+              "& when (@bg-type = 'video')": {
+                "background-image": "url(@fallBackImage)"
+              }
+            },
+            ".content-wrapper": {
+              "background": "@cardColor",
+              "@media (max-width: 991px)": {
+                ".image-wrapper": {
+                  "margin-bottom": "2rem"
+                }
+              },
+              "@media (max-width: 767px)": {
+                "padding": "1rem"
+              },
+              "@media (min-width: 768px) and (max-width: 991px)": {
+                "padding": "2rem"
+              },
+              "@media (min-width: 992px)": {
+                "padding": "5rem 3rem",
+                ".text-wrapper": {
+                  "padding-left": "2rem"
+                }
+              }
+            },
+            ".image-wrapper img": {
+              "width": "100%",
+              "object-fit": "cover"
+            }
+          },
+          "_name": "features17",
+          "_sourceTheme": "mobirise5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"features17\" group=\"Features\" data-bg-video=\"{{bg.type == 'video' && bg.value.url}}\" mbr-class=\"{'mbr-parallax-background': bg.parallax}\">\n    <mbr-parameters>\n        <header>Size</header>\n        <input type=\"checkbox\" title=\"Full Width\" name=\"fullWidth\">\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" step=\"1\" value=\"5\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" step=\"1\" value=\"6\">\n        <input type=\"range\" name=\"imageWidth\" title=\"Image\" min=\"4\" max=\"8\" step=\"1\" value=\"6\">\n        <header>Show/Hide</header>\n        <input type=\"checkbox\" title=\"Title\" name=\"showTitle\" checked>\n        <input type=\"checkbox\" title=\"Text\" name=\"showText\" checked>\n        <input type=\"checkbox\" title=\"Buttons\" name=\"showButtons\" checked>\n        <input type=\"color\" title=\"Card Color\" name=\"cardColor\" value=\"#acd6fe\" selected>\n        <header>Background</header>\n        <fieldset type=\"background\" name=\"bg\" parallax>\n            <input type=\"image\" title=\"Image\" value=\"@PROJECT_PATH@/assets/images/bridgetown-588x521.jpg\" selected>\n            <input type=\"color\" title=\"Color\" value=\"#ffffff\">\n            <input type=\"video\" title=\"Video\" value=\"https://vimeo.com/428046504\">\n        </fieldset>\n        <header condition=\"bg.type === 'video'\">Fallback Image</header>\n        <input type=\"image\" title=\"Fallback Image\" value=\"../_images/background13.jpg\" name=\"fallBackImage\" condition=\"bg.type === 'video'\">\n        <input type=\"checkbox\" title=\"Overlay\" name=\"overlay\" condition=\"bg.type !== 'color'\" checked>\n        <input type=\"color\" title=\"Overlay Color\" name=\"overlayColor\" value=\"#ffffff\" condition=\"overlay && bg.type !== 'color'\">\n        <input type=\"range\" inline title=\"Opacity\" name=\"overlayOpacity\" min=\"0\" max=\"1\" step=\"0.1\" value=\"0\" condition=\"overlay && bg.type !== 'color'\">\n    </mbr-parameters>\n\n    <div class=\"mbr-fallback-image disabled\" mbr-if=\"bg.type == 'video'\"></div>\n    <div class=\"mbr-overlay\" mbr-if=\"overlay && bg.type!== 'color'\" mbr-style=\"{'opacity': overlayOpacity, 'background-color': overlayColor}\">\n    </div>\n    <div mbr-class=\"{'container': !fullWidth, 'container-fluid': fullWidth}\">\n        <div class=\"content-wrapper\">\n            <div class=\"row align-items-center\">\n                <div class=\"col-12 col-lg-{{imageWidth}}\">\n                    <div class=\"image-wrapper\">\n                        <img src=\"@PROJECT_PATH@/assets/images/apostle20kerry20w.20mason-561x546.png\" alt=\"Mobirise Website Builder\">\n                    </div>\n                </div>\n                <div class=\"col-12 col-lg\">\n                    <div class=\"text-wrapper\">\n                        <h6 class=\"card-title mbr-fonts-style\" mbr-theme-style=\"display-2\" mbr-if=\"showTitle\" data-app-selector=\".card-title\">\n                            <b>Meet our Overseer</b></h6>\n                        <p class=\"mbr-text mbr-fonts-style mb-4\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\"><b>APOSTLE KERRY W. MASON</b><br><br>Apostle Kerry Wendell Mason was born and raised in the beautiful island of Barbados in the Eastern Caribbean. He gave his heart to the Lord at age 15 at a revival crusade at a church in his home community. He was filled with the Holy Spirit in 2002 and began preaching the Word of God one year later.<br>Mason was ordained as a minister in 2004 and has served in five churches under five pastors between 2004 and 2023 in the capacities of musician, singer, worship leader, sound engineer, music producer and choir director. He began flowing in the prophetic and preaching ministry during this time.<br>In 2024, Mason was ordained and set apart as a prophet of God. During this time, he has traveled to three nations preaching and prophesying, and operating in the healing and deliverance ministry. In 2025, he was confirmed as an apostle.<br>In January 2026, Mason founded Kings &amp; Priests International Ministries. The ministry started online and it quickly gained traction in his home land of Barbados as well as overseas with average attendance of thirty person per session with attendees in Barbados and all over the world.<br><br>Apostle Mason flows with strong prophetic accuracy with signs and wonders following. He also is a powerful preacher and teacher of the Word of God.</p>\n                        <div mbr-buttons mbr-theme-style=\"display-4\" class=\"mbr-section-btn mt-3\" mbr-if=\"showButtons\">\n                            <a class=\"btn btn-primary\" href=\"https://mobiri.se\" data-app-placeholder=\"Type Text\">\n                                Learn more\n                            </a>\n                        </div>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </div>\n</section>",
+          "_cid": "vFphKOVrdR",
+          "_anchor": "features17-6",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {}
+        },
+        {
+          "alias": false,
+          "_styles": {
+            "padding-top": "(@paddingTop * 1rem)",
+            "padding-bottom": "(@paddingBottom * 1rem)",
+            "& when (@bg-type = \"color\")": {
+              "background": "@bg-value"
+            },
+            "& when (@bg-type = \"image\")": {
+              "background-image": "url(@bg-value)"
+            },
+            ".mbr-fallback-image.disabled": {
+              "display": "none"
+            },
+            ".mbr-fallback-image": {
+              "display": "block",
+              "background-size": "cover",
+              "background-position": "center center",
+              "width": "100%",
+              "height": "100%",
+              "position": "absolute",
+              "top": "0",
+              "& when (@bg-type = 'video')": {
+                "background-image": "url(@fallBackImage)"
+              }
+            },
+            ".team-card": {
+              "margin-bottom": "2rem",
+              "transition": "all 0.3s",
+              "&:hover": {
+                "transform": "translateY(-10px)"
+              }
+            },
+            ".item-wrapper": {
+              "background": "@cardBg",
+              "border-radius": "4px",
+              "@media (max-width: 991px)": {
+                "margin-bottom": "2rem"
+              },
+              ".image-wrap img": {
+                "width": "100%"
+              },
+              ".content-wrap": {
+                "@media (min-width: 768px)": {
+                  "padding": "2rem"
+                },
+                "@media (max-width: 767px)": {
+                  "padding": "1rem"
+                }
+              }
+            },
+            ".social-row": {
+              "text-align": "center",
+              ".soc-item": {
+                "display": "inline-block",
+                "text-align": "center",
+                "border-radius": "50%",
+                "margin-right": "0.6rem",
+                "margin-bottom": "1rem",
+                "padding": "0.5rem",
+                "border": "2px solid @socialIconColor",
+                "transition": "all 0.3s",
+                ".mbr-iconfont": {
+                  "transition": "all 0.3s",
+                  "display": "flex",
+                  "justify-content": "center",
+                  "align-content": "center",
+                  "color": "@socialIconColor",
+                  "font-size": "1.5rem"
+                },
+                "&:hover": {
+                  "background-color": "@socialIconColor",
+                  ".mbr-iconfont": {
+                    "color": "contrast(@socialIconColor)"
+                  }
+                }
+              }
+            }
+          },
+          "_name": "team1",
+          "_sourceTheme": "mobirise5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"team1\" group=\"Team\" data-bg-video=\"{{bg.type == 'video' && bg.value.url}}\" mbr-class=\"{'mbr-parallax-background':bg.parallax}\">\n    <mbr-parameters>\n        <header>Size</header>\n        <input type=\"checkbox\" name=\"fullWidth\" title=\"Full Width\">\n        <input inline type=\"range\" title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"8\" step=\"1\" value=\"3\">\n        <input inline type=\"range\" title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"8\" step=\"1\" value=\"6\">\n        <header>Show/Hide</header>\n        <input type=\"checkbox\" title=\"Title\" name=\"showTitle\" checked>\n        <input type=\"checkbox\" title=\"Text\" name=\"showText\">\n        <select title=\"Columns\" name=\"columns\">\n            <option value=\"3\" selected>4</option>\n            <option value=\"4\">3</option>\n            <option value=\"6\">2</option>\n            <option value=\"12\">1</option>\n        </select>\n        <header>Card</header>\n        <input type=\"checkbox\" title=\"Name\" name=\"showName\" checked>\n        <input type=\"checkbox\" title=\"Role\" name=\"showRole\" checked>\n        <input type=\"checkbox\" title=\"Text\" name=\"showCardText\" checked>\n        <input type=\"checkbox\" title=\"Buttons\" name=\"showCardButtons\">\n        <input type=\"color\" title=\"BG\" name=\"cardBg\" value=\"#acd6fe\">\n        <header condition=\"showSocial\">Social</header>\n        <input type=\"checkbox\" title=\"Social\" name=\"showSocial\">\n        <input type=\"range\" name=\"socialCount\" title=\"Count\" min=\"1\" max=\"5\" step=\"1\" value=\"3\" condition=\"showSocial\">\n        <input type=\"color\" title=\"Color\" name=\"socialIconColor\" value=\"#6592e6\" condition=\"showSocial\">\n        <header>Background</header>\n        <fieldset type=\"background\" name=\"bg\" parallax>\n            <input type=\"image\" title=\"Image\" value=\"../_images/background1.jpg\" parallax>\n            <input type=\"color\" title=\"Color\" value=\"#acd6fe\" selected>\n            <input type=\"video\" title=\"Video\" value=\"https://vimeo.com/428046504\">\n        </fieldset>\n        <header condition=\"bg.type === 'video'\">Fallback Image</header>\n        <input type=\"image\" title=\"Fallback Image\" value=\"../_images/background13.jpg\" name=\"fallBackImage\" condition=\"bg.type === 'video'\">\n        <input type=\"checkbox\" title=\"Overlay\" name=\"overlay\" checked condition=\"bg.type !== 'color'\">\n        <input type=\"color\" title=\"Overlay Color\" name=\"overlayColor\" value=\"#000000\" condition=\"overlay && bg.type !== 'color'\">\n        <input type=\"range\" inline title=\"Opacity\" name=\"overlayOpacity\" min=\"0\" max=\"1\" step=\"0.1\" value=\"0.5\" condition=\"overlay && bg.type !== 'color'\">\n    </mbr-parameters>\n\n    <div class=\"mbr-fallback-image disabled\" mbr-if=\"bg.type == 'video'\"></div>\n    <div class=\"mbr-overlay\" mbr-if=\"overlay && bg.type!== 'color'\" mbr-style=\"{'opacity': overlayOpacity, 'background-color': overlayColor}\">\n    </div>\n    <div mbr-class=\"{'container': !fullWidth, 'container-fluid': fullWidth}\">\n        <div class=\"row justify-content-center\">\n            <div class=\"col-12\" mbr-if=\"showTitle || showText\">\n                <h3 class=\"mbr-section-title mbr-fonts-style align-center mb-4\" mbr-theme-style=\"display-2\" mbr-if=\"showTitle\" data-app-selector=\".mbr-section-title\"><b>Meet our Leaders</b></h3>\n                <p class=\"mbr-section-subtitle mbr-fonts-style align-center mb-5\" mbr-theme-style=\"display-5\" mbr-if=\"showText\" data-app-selector=\".mbr-section-subtitle\">\n                    Meet our team\n                </p>\n            </div>\n            <div class=\"item features-image mb-4 col-12 col-md-{{columns}}\">\n                <div class=\"item-wrapper\">\n                    <div class=\"image-wrap\">\n                        <img src=\"@PROJECT_PATH@/assets/images/merissa-1-458x458.png\" alt=\"Mobirise Website Builder\" data-slide-to=\"0\" data-bs-slide-to=\"0\">\n                    </div>\n                    <div class=\"content-wrap\">\n                        <h5 class=\"mbr-section-title card-title mbr-fonts-style align-center m-0\" mbr-theme-style=\"display-5\" mbr-if=\"showName\" data-app-selector=\".card-title, .social-row\">\n                            <b>Prophetess </b><br><b>Merissa Banfield</b></h5>\n                        <h6 class=\"mbr-role mbr-fonts-style align-center mb-3\" mbr-theme-style=\"display-4\" mbr-if=\"showRole\" data-app-selector=\".mbr-role, .social-row\">\n                            <b>BARBADOS</b></h6>\n                        <p class=\"card-text mbr-fonts-style align-center\" data-app-selector=\".card-text, .mbr-section-btn, .social-row\" mbr-theme-style=\"display-7\" mbr-if=\"showCardText\"></p>\n                        <div class=\"social-row display-7\" mbr-if=\"showSocial\">\n                            <div class=\"soc-item\">\n                                <a href=\"https://www.facebook.com/Mobirise/\" target=\"_blank\">\n                                    <span mbr-icon class=\"mbr-iconfont socicon socicon-facebook\"></span>\n                                </a>\n                            </div>\n                            <div class=\"soc-item\" mbr-if=\"socialCount>1\">\n                                <a href=\"https://twitter.com/mobirise\" target=\"_blank\">\n                                    <span mbr-icon class=\"mbr-iconfont socicon socicon-twitter\"></span>\n                                </a>\n                            </div>\n                            <div class=\"soc-item\" mbr-if=\"socialCount>2\">\n                                <a href=\"https://instagram.com/mobirise\" target=\"_blank\">\n                                    <span mbr-icon class=\"mbr-iconfont socicon socicon-instagram\"></span>\n                                </a>\n                            </div>\n                            <div class=\"soc-item\" mbr-if=\"socialCount>3\">\n                                <a href=\"https://www.youtube.com/c/mobirise\" target=\"_blank\">\n                                    <span mbr-icon class=\"mbr-iconfont socicon socicon-youtube\"></span>\n                                </a>\n                            </div>\n                            <div class=\"soc-item\" mbr-if=\"socialCount>4\">\n                                <a href=\"https://twitter.com/mobirise\" target=\"_blank\">\n                                    <span mbr-icon class=\"mbr-iconfont socicon socicon-telegram\"></span>\n                                </a>\n                            </div>\n                        </div>\n                        <div class=\"mbr-section-btn card-btn align-center\" mbr-buttons data-toolbar=\"-mbrBtnMove\" mbr-if=\"showCardButtons\" mbr-theme-style=\"display-4\">\n                            <a class=\"btn btn-primary\" href=\"https://mobiri.se\" data-app-placeholder=\"Type Text\">View\n                                Profile</a>\n                        </div>\n                    </div>\n                </div>\n            </div>\n\n            <div class=\"item features-image mb-4 col-12 col-md-{{columns}}\">\n                <div class=\"item-wrapper\">\n                    <div class=\"image-wrap\">\n                        <img src=\"@PROJECT_PATH@/assets/images/nekoda-ai-458x458.png\" alt=\"Mobirise Website Builder\" data-slide-to=\"1\" data-bs-slide-to=\"1\">\n                    </div>\n                    <div class=\"content-wrap\">\n                        <h5 class=\"mbr-section-title card-title mbr-fonts-style align-center m-0\" mbr-theme-style=\"display-5\" mbr-if=\"showName\" data-app-selector=\".card-title, .social-row\">\n                            <b>Prophetess</b><br><b>Nekoda Agard</b></h5>\n                        <h6 class=\"mbr-role mbr-fonts-style align-center mb-3\" mbr-theme-style=\"display-4\" mbr-if=\"showRole\" data-app-selector=\".mbr-role, .social-row\">\n                            <b>BARBADOS</b></h6>\n                        <p class=\"card-text mbr-fonts-style align-center\" data-app-selector=\".card-text, .mbr-section-btn, .social-row\" mbr-theme-style=\"display-7\" mbr-if=\"showCardText\"></p>\n                        <div class=\"social-row display-7\" mbr-if=\"showSocial\">\n                            <div class=\"soc-item\">\n                                <a href=\"https://www.facebook.com/Mobirise/\" target=\"_blank\">\n                                    <span mbr-icon class=\"mbr-iconfont socicon socicon-facebook\"></span>\n                                </a>\n                            </div>\n                            <div class=\"soc-item\" mbr-if=\"socialCount>1\">\n                                <a href=\"https://twitter.com/mobirise\" target=\"_blank\">\n                                    <span mbr-icon class=\"mbr-iconfont socicon socicon-twitter\"></span>\n                                </a>\n                            </div>\n                            <div class=\"soc-item\" mbr-if=\"socialCount>2\">\n                                <a href=\"https://instagram.com/mobirise\" target=\"_blank\">\n                                    <span mbr-icon class=\"mbr-iconfont socicon socicon-instagram\"></span>\n                                </a>\n                            </div>\n                            <div class=\"soc-item\" mbr-if=\"socialCount>3\">\n                                <a href=\"https://www.youtube.com/c/mobirise\" target=\"_blank\">\n                                    <span mbr-icon class=\"mbr-iconfont socicon socicon-youtube\"></span>\n                                </a>\n                            </div>\n                            <div class=\"soc-item\" mbr-if=\"socialCount>4\">\n                                <a href=\"https://twitter.com/mobirise\" target=\"_blank\">\n                                    <span mbr-icon class=\"mbr-iconfont socicon socicon-telegram\"></span>\n                                </a>\n                            </div>\n                        </div>\n                        <div class=\"mbr-section-btn card-btn align-center\" mbr-buttons data-toolbar=\"-mbrBtnMove\" mbr-if=\"showCardButtons\" mbr-theme-style=\"display-4\">\n                            <a class=\"btn btn-primary\" href=\"https://mobiri.se\" data-app-placeholder=\"Type Text\">View\n                                Profile</a>\n                        </div>\n                    </div>\n                </div>\n            </div>\n            \n            <div class=\"item features-image mb-4 col-12 col-md-{{columns}}\">\n                <div class=\"item-wrapper\">\n                    <div class=\"image-wrap\">\n                        <img src=\"@PROJECT_PATH@/assets/images/patricia-sam-458x458.png\" alt=\"Mobirise Website Builder\" data-slide-to=\"2\" data-bs-slide-to=\"2\">\n                    </div>\n                    <div class=\"content-wrap\">\n                        <h5 class=\"mbr-section-title card-title mbr-fonts-style align-center m-0\" mbr-theme-style=\"display-5\" mbr-if=\"showName\" data-app-selector=\".card-title, .social-row\"><b>Prophetess</b><br><b>Patricia Sam</b></h5>\n                        <h6 class=\"mbr-role mbr-fonts-style align-center mb-3\" mbr-theme-style=\"display-4\" mbr-if=\"showRole\" data-app-selector=\".mbr-role, .social-row\">\n                            <b>GUYANA</b></h6>\n                        <p class=\"card-text mbr-fonts-style align-center\" data-app-selector=\".card-text, .mbr-section-btn, .social-row\" mbr-theme-style=\"display-7\" mbr-if=\"showCardText\"></p>\n                        <div class=\"social-row display-7\" mbr-if=\"showSocial\">\n                            <div class=\"soc-item\">\n                                <a href=\"https://www.facebook.com/Mobirise/\" target=\"_blank\">\n                                    <span mbr-icon class=\"mbr-iconfont socicon socicon-facebook\"></span>\n                                </a>\n                            </div>\n                            <div class=\"soc-item\" mbr-if=\"socialCount>1\">\n                                <a href=\"https://twitter.com/mobirise\" target=\"_blank\">\n                                    <span mbr-icon class=\"mbr-iconfont socicon socicon-twitter\"></span>\n                                </a>\n                            </div>\n                            <div class=\"soc-item\" mbr-if=\"socialCount>2\">\n                                <a href=\"https://instagram.com/mobirise\" target=\"_blank\">\n                                    <span mbr-icon class=\"mbr-iconfont socicon socicon-instagram\"></span>\n                                </a>\n                            </div>\n                            <div class=\"soc-item\" mbr-if=\"socialCount>3\">\n                                <a href=\"https://www.youtube.com/c/mobirise\" target=\"_blank\">\n                                    <span mbr-icon class=\"mbr-iconfont socicon socicon-youtube\"></span>\n                                </a>\n                            </div>\n                            <div class=\"soc-item\" mbr-if=\"socialCount>4\">\n                                <a href=\"https://twitter.com/mobirise\" target=\"_blank\">\n                                    <span mbr-icon class=\"mbr-iconfont socicon socicon-telegram\"></span>\n                                </a>\n                            </div>\n                        </div>\n                        <div class=\"mbr-section-btn card-btn align-center\" mbr-buttons data-toolbar=\"-mbrBtnMove\" mbr-if=\"showCardButtons\" mbr-theme-style=\"display-4\">\n                            <a class=\"btn btn-primary\" href=\"https://mobiri.se\" data-app-placeholder=\"Type Text\">View\n                                Profile</a>\n                        </div>\n                    </div>\n                </div>\n            </div><div class=\"item features-image mb-4 col-12 col-md-{{columns}}\">\n                <div class=\"item-wrapper\">\n                    <div class=\"image-wrap\">\n                        <img src=\"@PROJECT_PATH@/assets/images/margaret-ai-426x426.png\" alt=\"Mobirise Website Builder\" data-slide-to=\"3\" data-bs-slide-to=\"3\">\n                    </div>\n                    <div class=\"content-wrap\">\n                        <h5 class=\"mbr-section-title card-title mbr-fonts-style align-center m-0\" mbr-theme-style=\"display-5\" mbr-if=\"showName\" data-app-selector=\".card-title, .social-row\"><b>Apostle</b><br><b>Margaret Johnson</b></h5>\n                        <h6 class=\"mbr-role mbr-fonts-style align-center mb-3\" mbr-theme-style=\"display-4\" mbr-if=\"showRole\" data-app-selector=\".mbr-role, .social-row\">\n                            <b>JAMAICA</b></h6>\n                        <p class=\"card-text mbr-fonts-style align-center\" data-app-selector=\".card-text, .mbr-section-btn, .social-row\" mbr-theme-style=\"display-7\" mbr-if=\"showCardText\"></p>\n                        <div class=\"social-row display-7\" mbr-if=\"showSocial\">\n                            <div class=\"soc-item\">\n                                <a href=\"https://www.facebook.com/Mobirise/\" target=\"_blank\">\n                                    <span mbr-icon class=\"mbr-iconfont socicon socicon-facebook\"></span>\n                                </a>\n                            </div>\n                            <div class=\"soc-item\" mbr-if=\"socialCount>1\">\n                                <a href=\"https://twitter.com/mobirise\" target=\"_blank\">\n                                    <span mbr-icon class=\"mbr-iconfont socicon socicon-twitter\"></span>\n                                </a>\n                            </div>\n                            <div class=\"soc-item\" mbr-if=\"socialCount>2\">\n                                <a href=\"https://instagram.com/mobirise\" target=\"_blank\">\n                                    <span mbr-icon class=\"mbr-iconfont socicon socicon-instagram\"></span>\n                                </a>\n                            </div>\n                            <div class=\"soc-item\" mbr-if=\"socialCount>3\">\n                                <a href=\"https://www.youtube.com/c/mobirise\" target=\"_blank\">\n                                    <span mbr-icon class=\"mbr-iconfont socicon socicon-youtube\"></span>\n                                </a>\n                            </div>\n                            <div class=\"soc-item\" mbr-if=\"socialCount>4\">\n                                <a href=\"https://twitter.com/mobirise\" target=\"_blank\">\n                                    <span mbr-icon class=\"mbr-iconfont socicon socicon-telegram\"></span>\n                                </a>\n                            </div>\n                        </div>\n                        <div class=\"mbr-section-btn card-btn align-center\" mbr-buttons data-toolbar=\"-mbrBtnMove\" mbr-if=\"showCardButtons\" mbr-theme-style=\"display-4\">\n                            <a class=\"btn btn-primary\" href=\"https://mobiri.se\" data-app-placeholder=\"Type Text\">View\n                                Profile</a>\n                        </div>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </div>\n</section>",
+          "_cid": "vFphQCuIsS",
+          "_anchor": "team1-7",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {}
+        },
+        {
+          "alias": false,
+          "_styles": {
+            "padding-top": "(@paddingTop * 1rem)",
+            "padding-bottom": "(@paddingBottom * 1rem)",
+            "& when (@bg-type = \"color\")": {
+              "background": "@bg-value"
+            },
+            "& when (@bg-type = \"image\")": {
+              "background-image": "url(@bg-value)"
+            },
+            ".mbr-fallback-image.disabled": {
+              "display": "none"
+            },
+            ".mbr-fallback-image": {
+              "display": "block",
+              "background-size": "cover",
+              "background-position": "center center",
+              "width": "100%",
+              "height": "100%",
+              "position": "absolute",
+              "top": "0",
+              "& when (@bg-type = 'video')": {
+                "background-image": "url(@fallBackImage)"
+              }
+            },
+            ".team-card": {
+              "margin-bottom": "2rem",
+              "transition": "all 0.3s",
+              "&:hover": {
+                "transform": "translateY(-10px)"
+              }
+            },
+            ".item-wrapper": {
+              "background": "@cardBg",
+              "border-radius": "4px",
+              "@media (max-width: 991px)": {
+                "margin-bottom": "2rem"
+              },
+              ".image-wrap img": {
+                "width": "100%"
+              },
+              ".content-wrap": {
+                "@media (min-width: 768px)": {
+                  "padding": "2rem"
+                },
+                "@media (max-width: 767px)": {
+                  "padding": "1rem"
+                }
+              }
+            },
+            ".social-row": {
+              "text-align": "center",
+              ".soc-item": {
+                "display": "inline-block",
+                "text-align": "center",
+                "border-radius": "50%",
+                "margin-right": "0.6rem",
+                "margin-bottom": "1rem",
+                "padding": "0.5rem",
+                "border": "2px solid @socialIconColor",
+                "transition": "all 0.3s",
+                ".mbr-iconfont": {
+                  "transition": "all 0.3s",
+                  "display": "flex",
+                  "justify-content": "center",
+                  "align-content": "center",
+                  "color": "@socialIconColor",
+                  "font-size": "1.5rem"
+                },
+                "&:hover": {
+                  "background-color": "@socialIconColor",
+                  ".mbr-iconfont": {
+                    "color": "contrast(@socialIconColor)"
+                  }
+                }
+              }
+            }
+          },
+          "_name": "team1",
+          "_sourceTheme": "mobirise5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"team1\" group=\"Team\" data-bg-video=\"{{bg.type == 'video' && bg.value.url}}\" mbr-class=\"{'mbr-parallax-background':bg.parallax}\">\n    <mbr-parameters>\n        <header>Size</header>\n        <input type=\"checkbox\" name=\"fullWidth\" title=\"Full Width\">\n        <input inline type=\"range\" title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"8\" step=\"1\" value=\"1\">\n        <input inline type=\"range\" title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"8\" step=\"1\" value=\"6\">\n        <header>Show/Hide</header>\n        <input type=\"checkbox\" title=\"Title\" name=\"showTitle\" checked>\n        <input type=\"checkbox\" title=\"Text\" name=\"showText\">\n        <select title=\"Columns\" name=\"columns\">\n            <option value=\"3\">4</option>\n            <option value=\"4\" selected>3</option>\n            <option value=\"6\">2</option>\n            <option value=\"12\">1</option>\n        </select>\n        <header>Card</header>\n        <input type=\"checkbox\" title=\"Name\" name=\"showName\" checked>\n        <input type=\"checkbox\" title=\"Role\" name=\"showRole\" checked>\n        <input type=\"checkbox\" title=\"Text\" name=\"showCardText\">\n        <input type=\"checkbox\" title=\"Buttons\" name=\"showCardButtons\">\n        <input type=\"color\" title=\"BG\" name=\"cardBg\" value=\"#acd6fe\">\n        <header condition=\"showSocial\">Social</header>\n        <input type=\"checkbox\" title=\"Social\" name=\"showSocial\">\n        <input type=\"range\" name=\"socialCount\" title=\"Count\" min=\"1\" max=\"5\" step=\"1\" value=\"3\" condition=\"showSocial\">\n        <input type=\"color\" title=\"Color\" name=\"socialIconColor\" value=\"#6592e6\" condition=\"showSocial\">\n        <header>Background</header>\n        <fieldset type=\"background\" name=\"bg\" parallax>\n            <input type=\"image\" title=\"Image\" value=\"../_images/background1.jpg\" parallax>\n            <input type=\"color\" title=\"Color\" value=\"#acd6fe\" selected>\n            <input type=\"video\" title=\"Video\" value=\"https://vimeo.com/428046504\">\n        </fieldset>\n        <header condition=\"bg.type === 'video'\">Fallback Image</header>\n        <input type=\"image\" title=\"Fallback Image\" value=\"../_images/background13.jpg\" name=\"fallBackImage\" condition=\"bg.type === 'video'\">\n        <input type=\"checkbox\" title=\"Overlay\" name=\"overlay\" checked condition=\"bg.type !== 'color'\">\n        <input type=\"color\" title=\"Overlay Color\" name=\"overlayColor\" value=\"#000000\" condition=\"overlay && bg.type !== 'color'\">\n        <input type=\"range\" inline title=\"Opacity\" name=\"overlayOpacity\" min=\"0\" max=\"1\" step=\"0.1\" value=\"0.5\" condition=\"overlay && bg.type !== 'color'\">\n    </mbr-parameters>\n\n    <div class=\"mbr-fallback-image disabled\" mbr-if=\"bg.type == 'video'\"></div>\n    <div class=\"mbr-overlay\" mbr-if=\"overlay && bg.type!== 'color'\" mbr-style=\"{'opacity': overlayOpacity, 'background-color': overlayColor}\">\n    </div>\n    <div mbr-class=\"{'container': !fullWidth, 'container-fluid': fullWidth}\">\n        <div class=\"row justify-content-center\">\n            <div class=\"col-12\" mbr-if=\"showTitle || showText\">\n                <h3 class=\"mbr-section-title mbr-fonts-style align-center mb-4\" mbr-theme-style=\"display-2\" mbr-if=\"showTitle\" data-app-selector=\".mbr-section-title\"></h3>\n                <p class=\"mbr-section-subtitle mbr-fonts-style align-center mb-5\" mbr-theme-style=\"display-5\" mbr-if=\"showText\" data-app-selector=\".mbr-section-subtitle\">\n                    Meet our team\n                </p>\n            </div>\n            <div class=\"item features-image mb-4 col-12 col-md-{{columns}}\">\n                <div class=\"item-wrapper\">\n                    <div class=\"image-wrap\">\n                        <img src=\"@PROJECT_PATH@/assets/images/kivaran-ai-632x635.jpg\" alt=\"Mobirise Website Builder\">\n                    </div>\n                    <div class=\"content-wrap\">\n                        <h5 class=\"mbr-section-title card-title mbr-fonts-style align-center m-0\" mbr-theme-style=\"display-5\" mbr-if=\"showName\" data-app-selector=\".card-title, .social-row\">\n                            <b>Prophetess</b><br><b>Kivaran Greenidge</b></h5>\n                        <h6 class=\"mbr-role mbr-fonts-style align-center mb-3\" mbr-theme-style=\"display-4\" mbr-if=\"showRole\" data-app-selector=\".mbr-role, .social-row\"><b>UNITED KINGDOM</b></h6>\n                        <p class=\"card-text mbr-fonts-style align-center\" data-app-selector=\".card-text, .mbr-section-btn, .social-row\" mbr-theme-style=\"display-7\" mbr-if=\"showCardText\">\n                            No special actions required, all sites you make with Mobirise are mobile-friendly.\n                        </p>\n                        <div class=\"social-row display-7\" mbr-if=\"showSocial\">\n                            <div class=\"soc-item\">\n                                <a href=\"https://www.facebook.com/Mobirise/\" target=\"_blank\">\n                                    <span mbr-icon class=\"mbr-iconfont socicon socicon-facebook\"></span>\n                                </a>\n                            </div>\n                            <div class=\"soc-item\" mbr-if=\"socialCount>1\">\n                                <a href=\"https://twitter.com/mobirise\" target=\"_blank\">\n                                    <span mbr-icon class=\"mbr-iconfont socicon socicon-twitter\"></span>\n                                </a>\n                            </div>\n                            <div class=\"soc-item\" mbr-if=\"socialCount>2\">\n                                <a href=\"https://instagram.com/mobirise\" target=\"_blank\">\n                                    <span mbr-icon class=\"mbr-iconfont socicon socicon-instagram\"></span>\n                                </a>\n                            </div>\n                            <div class=\"soc-item\" mbr-if=\"socialCount>3\">\n                                <a href=\"https://www.youtube.com/c/mobirise\" target=\"_blank\">\n                                    <span mbr-icon class=\"mbr-iconfont socicon socicon-youtube\"></span>\n                                </a>\n                            </div>\n                            <div class=\"soc-item\" mbr-if=\"socialCount>4\">\n                                <a href=\"https://twitter.com/mobirise\" target=\"_blank\">\n                                    <span mbr-icon class=\"mbr-iconfont socicon socicon-telegram\"></span>\n                                </a>\n                            </div>\n                        </div>\n                        <div class=\"mbr-section-btn card-btn align-center\" mbr-buttons data-toolbar=\"-mbrBtnMove\" mbr-if=\"showCardButtons\" mbr-theme-style=\"display-4\">\n                            <a class=\"btn btn-primary\" href=\"https://mobiri.se\" data-app-placeholder=\"Type Text\">View\n                                Profile</a>\n                        </div>\n                    </div>\n                </div>\n            </div>\n\n            <div class=\"item features-image mb-4 col-12 col-md-{{columns}}\">\n                <div class=\"item-wrapper\">\n                    <div class=\"image-wrap\">\n                        <img src=\"@PROJECT_PATH@/assets/images/yasmin-1-632x704.png\" alt=\"Mobirise Website Builder\">\n                    </div>\n                    <div class=\"content-wrap\">\n                        <h5 class=\"mbr-section-title card-title mbr-fonts-style align-center m-0\" mbr-theme-style=\"display-5\" mbr-if=\"showName\" data-app-selector=\".card-title, .social-row\">\n                            <b>Prophetess</b><br><b>Yasmin Greaves</b></h5>\n                        <h6 class=\"mbr-role mbr-fonts-style align-center mb-3\" mbr-theme-style=\"display-4\" mbr-if=\"showRole\" data-app-selector=\".mbr-role, .social-row\">\n                            <b>UNITED STATES</b></h6>\n                        <p class=\"card-text mbr-fonts-style align-center\" data-app-selector=\".card-text, .mbr-section-btn, .social-row\" mbr-theme-style=\"display-7\" mbr-if=\"showCardText\">\n                            Use Mobirise website building software to create multiple sites for your clients.\n                        </p>\n                        <div class=\"social-row display-7\" mbr-if=\"showSocial\">\n                            <div class=\"soc-item\">\n                                <a href=\"https://www.facebook.com/Mobirise/\" target=\"_blank\">\n                                    <span mbr-icon class=\"mbr-iconfont socicon socicon-facebook\"></span>\n                                </a>\n                            </div>\n                            <div class=\"soc-item\" mbr-if=\"socialCount>1\">\n                                <a href=\"https://twitter.com/mobirise\" target=\"_blank\">\n                                    <span mbr-icon class=\"mbr-iconfont socicon socicon-twitter\"></span>\n                                </a>\n                            </div>\n                            <div class=\"soc-item\" mbr-if=\"socialCount>2\">\n                                <a href=\"https://instagram.com/mobirise\" target=\"_blank\">\n                                    <span mbr-icon class=\"mbr-iconfont socicon socicon-instagram\"></span>\n                                </a>\n                            </div>\n                            <div class=\"soc-item\" mbr-if=\"socialCount>3\">\n                                <a href=\"https://www.youtube.com/c/mobirise\" target=\"_blank\">\n                                    <span mbr-icon class=\"mbr-iconfont socicon socicon-youtube\"></span>\n                                </a>\n                            </div>\n                            <div class=\"soc-item\" mbr-if=\"socialCount>4\">\n                                <a href=\"https://twitter.com/mobirise\" target=\"_blank\">\n                                    <span mbr-icon class=\"mbr-iconfont socicon socicon-telegram\"></span>\n                                </a>\n                            </div>\n                        </div>\n                        <div class=\"mbr-section-btn card-btn align-center\" mbr-buttons data-toolbar=\"-mbrBtnMove\" mbr-if=\"showCardButtons\" mbr-theme-style=\"display-4\">\n                            <a class=\"btn btn-primary\" href=\"https://mobiri.se\" data-app-placeholder=\"Type Text\">View\n                                Profile</a>\n                        </div>\n                    </div>\n                </div>\n            </div>\n            \n            \n        </div>\n    </div>\n</section>",
+          "_cid": "vFphRysMXa",
+          "_anchor": "team1-8",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {}
+        }
+      ]
+    }
+  }
+}
